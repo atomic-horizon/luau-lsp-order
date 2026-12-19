@@ -12,6 +12,8 @@
 #include "LSP/Diagnostics.hpp"
 #include "LSP/Sentry.hpp"
 
+LUAU_FASTFLAG(LuauSolverV2)
+
 #ifdef LSP_BUILD_WITH_SENTRY
 // sentry.h pulls in <windows.h>
 #ifdef _WIN32
@@ -923,7 +925,7 @@ void LanguageServer::onDidChangeWorkspaceFolders(const lsp::DidChangeWorkspaceFo
 
 void LanguageServer::onDidChangeWatchedFiles(const lsp::DidChangeWatchedFilesParams& params)
 {
-    Luau::DenseHashMap<WorkspaceFolderPtr, std::vector<lsp::FileEvent>> workspaceChanges{nullptr};
+    Luau::DenseHashMap<WorkspaceFolderPtr, std::vector<lsp::FileEvent>> workspaceChanges{};
 
     for (const auto& change : params.changes)
     {

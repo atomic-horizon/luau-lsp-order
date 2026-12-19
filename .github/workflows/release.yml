@@ -15,6 +15,18 @@ jobs:
     outputs:
       upload_url: ${{ steps.create_release.outputs.upload_url }}
     steps:
+      - uses: actions/checkout@v4
+
+      - name: Compose Release Notes
+        id: notes
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          delimiter="$(openssl rand -hex 8)"
+          echo "body<<$delimiter" >> "$GITHUB_OUTPUT"
+          python3 scripts/compose_release_notes.py "${{ github.ref_name }}" >> "$GITHUB_OUTPUT"
+          echo "$delimiter" >> "$GITHUB_OUTPUT"
+
       - name: Create Release
         id: create_release
         uses: actions/create-release@v1
@@ -23,6 +35,7 @@ jobs:
         with:
           tag_name: ${{ github.ref }}
           release_name: ${{ github.ref }}
+          body: ${{ steps.notes.outputs.body }}
           draft: true
 
   # build-plugin:
@@ -85,6 +98,9 @@ jobs:
 
     name: ${{ matrix.os }}
     runs-on: ${{ matrix.os }}
+    permissions:
+      contents: write # Upload release assets
+      id-token: write # Trusted Publishing to the Visual Studio Marketplace
     steps:
       - uses: actions/checkout@v4
         with:
@@ -94,7 +110,7 @@ jobs:
       - name: Setup Node
         uses: actions/setup-node@v4
         with:
-          node-version: 20
+          node-version: 22
 
       - name: Build Server
         run: |
@@ -197,8 +213,8 @@ jobs:
 
       - name: Publish Extension
         working-directory: editors/code
-        run: npx @vscode/vsce publish --pat ${{ secrets.MARKETPLACE_TOKEN }} --target ${{ join(matrix.code-target, ' ') }}
+        run: npx @vscode/vsce publish --oidc --target ${{ join(matrix.code-target, ' ') }}
 
       - name: Publish OpenVSX Extension
         working-directory: editors/code
-        run: npx ovsx publish --pat ${{ secrets.OVSX_TOKEN }} --target ${{ join(matrix.code-target, ' ') }}
+        run: npx ovsx publish --trusted-publishing --target ${{ join(matrix.code-target, ' ') }}
