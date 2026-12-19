@@ -176,7 +176,7 @@ void WorkspaceFolder::onDidSaveTextDocument(const lsp::DocumentUri& uri, const l
     auto config = client->getConfiguration(rootUri);
     if (isWorkspaceDiagnosticsEnabled(client, config))
     {
-        Luau::DenseHashSet<Luau::ModuleName> dependents{""};
+        Luau::DenseHashSet<Luau::ModuleName> dependents{};
         frontend.traverseDependents(fileResolver.getModuleName(uri),
             [&dependents](Luau::SourceNode& sourceNode)
             {
@@ -220,6 +220,22 @@ void WorkspaceFolder::onDidSaveTextDocument(const lsp::DocumentUri& uri, const l
     }
 }
 
+// The frontend erases a module whose source is gone, which destroys its types. The retained type graph of
+// an already-checked dependent may reference those types, and marking the dependents dirty is not enough:
+// fragment autocomplete deliberately reads the stale type graph of a dirty module. Flag the dependents as
+// having invalid dependencies so that their stale type graphs are not used until they have been rechecked
+static void invalidateDependents(Luau::Frontend& frontend, const Luau::ModuleName& moduleName)
+{
+    frontend.traverseDependents(moduleName,
+        [](Luau::SourceNode& sourceNode)
+        {
+            bool alreadyInvalid = sourceNode.hasInvalidModuleDependency(false) && sourceNode.hasInvalidModuleDependency(true);
+            sourceNode.setInvalidModuleDependency(true, /* forAutocomplete= */ false);
+            sourceNode.setInvalidModuleDependency(true, /* forAutocomplete= */ true);
+            return !alreadyInvalid;
+        });
+}
+
 void WorkspaceFolder::closeTextDocument(const lsp::DocumentUri& uri)
 {
     fileResolver.managedFiles.erase(uri);
@@ -227,6 +243,8 @@ void WorkspaceFolder::closeTextDocument(const lsp::DocumentUri& uri)
     // Mark the module as dirty as we no longer track its changes
     auto config = client->getConfiguration(rootUri);
     auto moduleName = fileResolver.getModuleName(uri);
+    if (!uri.exists())
+        invalidateDependents(frontend, moduleName);
     frontend.markDirty(moduleName);
     poisonedModules.erase(moduleName);
 
@@ -279,6 +297,7 @@ void WorkspaceFolder::onDidChangeWatchedFiles(const std::vector<lsp::FileEvent>&
     auto config = client->getConfiguration(rootUri);
 
     std::vector<Luau::ModuleName> dirtyFiles;
+    std::vector<Luau::ModuleName> deletedModules;
     std::vector<Uri> deletedFiles;
     bool pluginFileChanged = false;
 
@@ -307,18 +326,31 @@ void WorkspaceFolder::onDidChangeWatchedFiles(const std::vector<lsp::FileEvent>&
             if (!pluginFileChanged && isPluginFile(change.uri))
                 pluginFileChanged = true;
 
-            // Note: we should always mark as dirty, even if the file is ignored
             auto moduleName = fileResolver.getModuleName(change.uri);
-            frontend.markDirty(moduleName, &dirtyFiles);
             poisonedModules.erase(moduleName);
 
             if (change.type == lsp::FileChangeType::Deleted)
+            {
+                // Fully erase the module from the frontend's caches (including `sourceNodes`, which
+                // is what drives string require auto-import suggestions) so a renamed/deleted file
+                // stops being suggested. This also marks any dependents dirty so they get rechecked.
+                invalidateDependents(frontend, moduleName);
+                deletedModules.push_back(moduleName);
                 deletedFiles.push_back(change.uri);
+            }
+            else
+            {
+                // Note: we should always mark as dirty, even if the file is ignored
+                frontend.markDirty(moduleName, &dirtyFiles);
+            }
         }
     }
 
     if (pluginFileChanged)
         reloadPlugins();
+
+    if (!deletedModules.empty())
+        frontend.clearModules(deletedModules);
 
     // Parse require graph for files if indexing enable
     if (config.index.enabled && appliedFirstTimeConfiguration)

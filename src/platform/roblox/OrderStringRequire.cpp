@@ -4,7 +4,7 @@
 #include "Luau/TypeArena.h"
 #include "Luau/TypeInfer.h"
 
-LUAU_FASTFLAG(DebugLuauCyclicRequireTypeInference)
+LUAU_FASTFLAG(LuauCyclicRequireTypeInference)
 
 #ifdef ORDER_STRING_REQUIRE
 
@@ -34,11 +34,11 @@ struct MagicOrderStringRequire final : Luau::MagicFunction
 };
 
 // `ConstraintSolver::reportError` gained a module-name parameter behind
-// DebugLuauCyclicRequireTypeInference; the pre-flag overload is now DEPRECATED_reportError.
+// LuauCyclicRequireTypeInference; the pre-flag overload is now DEPRECATED_reportError.
 // Mirrors the branching that `MagicRequire::infer` does in BuiltinDefinitions.cpp.
 static void reportRequireError(const Luau::MagicFunctionCallContext& context, const std::string& moduleName)
 {
-    if (FFlag::DebugLuauCyclicRequireTypeInference)
+    if (FFlag::LuauCyclicRequireTypeInference)
         context.solver->reportError(
             Luau::UnknownRequire{moduleName}, context.callSite->args.data[0]->location, *context.constraint->moduleName);
     else
@@ -136,7 +136,7 @@ bool MagicOrderStringRequire::infer(const Luau::MagicFunctionCallContext& contex
     // Prevent self-requires (mirrors the old-solver path). The current module is identified
     // the same way builtin MagicRequire::infer does.
     const Luau::ModuleName& currentModuleName =
-        FFlag::DebugLuauCyclicRequireTypeInference ? *context.constraint->moduleName : context.solver->module->name;
+        FFlag::LuauCyclicRequireTypeInference ? *context.constraint->moduleName : context.solver->module->name;
     if (*virtualPath == currentModuleName)
     {
         reportRequireError(context, moduleName);
@@ -148,7 +148,7 @@ bool MagicOrderStringRequire::infer(const Luau::MagicFunctionCallContext& contex
 
     // resolveModule consults requireCycles and yields `any` for cyclic edges, which is what
     // keeps intentional Order service cycles from embedding freeable cross-module TypeIds.
-    Luau::TypeId resultTy = FFlag::DebugLuauCyclicRequireTypeInference
+    Luau::TypeId resultTy = FFlag::LuauCyclicRequireTypeInference
                                 ? context.solver->resolveModule(moduleInfo, context.callSite->args.data[0]->location, *context.constraint->moduleName)
                                 : context.solver->DEPRECATED_resolveModule(moduleInfo, context.callSite->args.data[0]->location);
 

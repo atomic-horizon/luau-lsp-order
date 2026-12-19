@@ -1,4 +1,4 @@
---#METADATA#{"CREATABLE_INSTANCES": ["AccessoryDescription", "Accoutrement", "Accessory", "Hat", "AdPlacement", "AdPortal", "AdvancedDragger", "Animation", "AnimationGraphDefinition", "CurveAnimation", "KeyframeSequence", "AnimationController", "AnimationNodeDefinition", "AnimationPlayer", "AnimationRigData", "AnimationValueNodeDefinition", "AnimationValueOutputDefinition", "Animator", "Annotation", "WorkspaceAnnotation", "Atmosphere", "Attachment", "Bone", "AudioAnalyzer", "AudioChannelMixer", "AudioChannelSplitter", "AudioChorus", "AudioCompressor", "AudioDeviceInput", "AudioDeviceOutput", "AudioDistortion", "AudioEcho", "AudioEmitter", "AudioEqualizer", "AudioFader", "AudioFilter", "AudioFlanger", "AudioGate", "AudioLimiter", "AudioListener", "AudioPitchShifter", "AudioPlayer", "AudioRecorder", "AudioReverb", "AudioSearchParams", "AudioSpeechToText", "AudioStreamReader", "AudioStreamWriter", "AudioTextToSpeech", "AudioTremolo", "AudioWindSynthesizer", "AvatarAbilityRules", "AvatarAccessoryRules", "AvatarAnimationRules", "AvatarBodyRules", "AvatarClothingRules", "AvatarCollisionRules", "AvatarEffectDescription", "AvatarRules", "Backpack", "RemoteEvent", "UnreliableRemoteEvent", "WrapDeformer", "WrapLayer", "WrapTarget", "Beam", "BindableEvent", "BindableFunction", "BodyAngularVelocity", "BodyForce", "BodyGyro", "BodyPosition", "BodyThrust", "BodyVelocity", "RocketPropulsion", "BodyPartDescription", "Breakpoint", "BodyColors", "CharacterMesh", "Pants", "Shirt", "ShirtGraphic", "Skin", "ClickDetector", "DragDetector", "Clouds", "CompositeValueCurve", "Configuration", "AlignOrientation", "AlignPosition", "AngularVelocity", "AnimationConstraint", "BallSocketConstraint", "HingeConstraint", "LineForce", "LinearVelocity", "PlaneConstraint", "Plane", "RigidConstraint", "RodConstraint", "RopeConstraint", "CylindricalConstraint", "PrismaticConstraint", "SpringConstraint", "Torque", "TorsionSpringConstraint", "UniversalConstraint", "VectorForce", "ControlState", "HumanoidController", "SkateboardController", "VehicleController", "AirController", "ClimbController", "GroundController", "SwimController", "ControllerManager", "CustomEvent", "CustomEventReceiver", "CustomLog", "BlockMesh", "CylinderMesh", "FileMesh", "SpecialMesh", "DataStoreGetOptions", "DataStoreIncrementOptions", "DataStoreOptions", "DataStoreSetOptions", "DebuggerWatch", "Dialog", "DialogChoice", "DigitsRigDescription", "Dragger", "EulerRotationCurve", "ExperienceInviteOptions", "ExplorerFilter", "Explosion", "FaceControls", "Decal", "Texture", "Hole", "MotorFeature", "FeatureMatchingTable", "Fire", "FloatCurve", "FlyweightService", "CSGDictionaryService", "NonReplicatedCSGDictionaryService", "Folder", "GeneratedFolder", "FollowRotationBoneBehavior", "FollowTwistBoneBehavior", "ForceField", "FunctionalTest", "GetTextBoundsParams", "CanvasGroup", "Frame", "ImageButton", "TextButton", "ImageLabel", "TextLabel", "InputActionLabel", "RelativeGui", "ScrollingFrame", "TextBox", "TextChannelWindow", "VideoDisplay", "VideoFrame", "ViewportFrame", "BillboardGui", "ScreenGui", "GuiMain", "AdGui", "SurfaceGui", "FloorWire", "SelectionBox", "BoxHandleAdornment", "ConeHandleAdornment", "CylinderHandleAdornment", "ImageHandleAdornment", "LineHandleAdornment", "PyramidHandleAdornment", "SphereHandleAdornment", "WireframeHandleAdornment", "ParabolaAdornment", "SelectionSphere", "ArcHandles", "Handles", "SurfaceSelection", "SelectionPartLasso", "SelectionPointLasso", "Path2D", "HapticEffect", "HeightmapImporterService", "HiddenSurfaceRemovalAsset", "Highlight", "Humanoid", "HumanoidDescription", "HumanoidRigDescription", "IKControl", "InputAction", "InputBinding", "InputContext", "InternalSyncItem", "RotateP", "RotateV", "Glue", "ManualGlue", "ManualWeld", "Motor", "Motor6D", "Rotate", "Snap", "VelocityMotor", "Weld", "Keyframe", "KeyframeMarker", "PointLight", "SpotLight", "SurfaceLight", "LocalizationTable", "AuroraScript", "Script", "LocalScript", "ModuleScript", "MakeupDescription", "MarkerCurve", "MaterialVariant", "MemoryStoreService", "Message", "Hint", "NoCollisionConstraint", "Noise", "OperationGraph", "CornerWedgePart", "Part", "FlagStand", "Seat", "SkateboardPlatform", "SpawnLocation", "WedgePart", "MeshPart", "PartOperation", "IntersectOperation", "NegateOperation", "UnionOperation", "TrussPart", "VehicleSeat", "Camera", "ViewportCamera", "Model", "Actor", "HopperBin", "Tool", "Flag", "ProceduralModel", "WorldModel", "PartOperationAsset", "ParticleEmitter", "ParticleEmitter2D", "Path3D", "PathfindingLink", "PathfindingModifier", "Player", "PluginAction", "PluginCapabilities", "NumberPose", "Pose", "BloomEffect", "BlurEffect", "ColorCorrectionEffect", "ColorGradingEffect", "DepthOfFieldEffect", "SunRaysEffect", "ProximityPrompt", "ProximityPromptService", "RTAnimationTracker", "RealtimeMedia", "ReflectionMetadata", "ReflectionMetadataCallbacks", "ReflectionMetadataClasses", "ReflectionMetadataEnums", "ReflectionMetadataEvents", "ReflectionMetadataFunctions", "ReflectionMetadataClass", "ReflectionMetadataEnum", "ReflectionMetadataEnumItem", "ReflectionMetadataMember", "ReflectionMetadataProperties", "ReflectionMetadataYieldFunctions", "RemoteFunction", "RenderingTest", "RotationCurve", "AtmosphereSensor", "BuoyancySensor", "ControllerPartSensor", "FluidForceSensor", "PhysicsActivitySensor", "Sky", "Smoke", "Sound", "ChorusSoundEffect", "CompressorSoundEffect", "DistortionSoundEffect", "EchoSoundEffect", "EqualizerSoundEffect", "FlangeSoundEffect", "PitchShiftSoundEffect", "ReverbSoundEffect", "TremoloSoundEffect", "SoundGroup", "Sparkles", "StandalonePluginScripts", "StarterGear", "StateMachineDefinition", "StateMachineTransitionDefinition", "StudioAttachment", "StudioCallout", "StyleRule", "StyleSheet", "StyleDerive", "StyleLink", "StyleQuery", "SurfaceAppearance", "Team", "TeleportOptions", "TerrainDetail", "TerrainRegion", "TestService", "TextChannel", "TextChatCommand", "TextChatMessageProperties", "BubbleChatMessageProperties", "TextDocument", "TextGenerator", "TrackerStreamAnimation", "Trail", "Tween", "UIBlur", "UIAspectRatioConstraint", "UISizeConstraint", "UITextSizeConstraint", "UICorner", "UIDragDetector", "UIFlexItem", "UIGradient", "UIGridLayout", "UIListLayout", "UIPageLayout", "UITableLayout", "UIPadding", "UIScale", "UIShadow", "UIStroke", "BinaryStringValue", "BoolValue", "BrickColorValue", "CFrameValue", "Color3Value", "DoubleConstrainedValue", "IntConstrainedValue", "IntValue", "NumberValue", "ObjectValue", "RayValue", "StringValue", "Vector3Value", "ValueCurve", "Vector3Curve", "VideoDeviceInput", "VideoPlayer", "VirtualInputManager", "VisualizationMode", "VisualizationModeCategory", "WeldConstraint", "Wire", "WrapTextureTransfer"], "SERVICES": ["AccountService", "AchievementService", "ActivityHistoryEventService", "AdService", "AnalyticsService", "AnimatedImageService", "AnimationClipProvider", "AnimationFromVideoCreatorService", "AnimationFromVideoCreatorStudioService", "AnnotationsService", "AppAgeSignalsService", "AppLifecycleObserverService", "AppRatingPromptService", "AppUpdateService", "AssetCounterService", "AssetDeliveryProxy", "AssetImportService", "AssetManagerService", "AssetQualityService", "AssetService", "AudioFocusService", "AuroraScriptService", "AuroraService", "AvatarChatService", "AvatarCreationService", "AvatarEditorService", "AvatarImportService", "AvatarSettings", "BackendReplicatedStorage", "BackendServerScriptService", "BackendServerStorage", "BadgeService", "CoreGui", "StarterGui", "BranchService", "BrowserService", "BugReporterService", "CacheableContentProvider", "HSRDataContentProvider", "MeshContentProvider", "SlimContentProvider", "SolidModelContentProvider", "WrapContentProvider", "CallingService", "CalloutService", "CaptureService", "ChangeHistoryService", "ChangeHistoryStreamingService", "Chat", "ClientStorageService", "CloudCRUDService", "CloudClientService", "CloudExecutionService", "ClusterPacketCache", "CollaboratorsService", "CollectionService", "CommerceService", "ConfigService", "ConfigureServerService", "ConnectivityService", "ContentProvider", "ContextActionService", "ControllerService", "CookiesService", "CoreGuiConfiguration", "CorePackages", "CoreScriptDebuggingManagerHelper", "CoreScriptSyncService", "CreationDBService", "CreatorStoreService", "CrossDMScriptChangeListener", "DataStoreService", "Debris", "DebugSettings", "DebuggablePluginWatcher", "DebuggerConnectionManager", "DebuggerManager", "DebuggerUIService", "DeferredAssetManagerService", "DesignFoundationsService", "DeviceDisplayService", "DeviceIdService", "DraftsService", "DraggerService", "EditableService", "EditorSourceService", "EncodingService", "EventIngestService", "ExampleV2Service", "ExperienceAuthService", "ExperienceNotificationService", "ExperienceService", "ExperienceStateCaptureService", "ExperienceStateRecordingService", "ExplorerServiceVisibilityService", "ExternalIdentityService", "FaceAnimatorService", "FacialAgeEstimationService", "FacialAnimationRecordingService", "FacialAnimationStreamingServiceV2", "FeatureMatchingService", "FeatureRestrictionManager", "FileManagerService", "FileSyncReplicationService", "FlagStandService", "FlyweightService", "CSGDictionaryService", "NonReplicatedCSGDictionaryService", "FriendService", "FriendsCallingService", "GameDownloaderService", "GamePassService", "GameSettings", "GamepadService", "GenerationService", "GenericChallengeService", "Geometry", "GeometryService", "GongService", "GroupService", "GuiService", "GuidRegistryService", "HapticService", "HarmonyService", "HeapProfilerService", "HeatmapQueryService", "HeatmapService", "HeightmapImporterService", "HiddenPlayerService", "Hopper", "HttpRbxApiService", "HttpService", "ILegacyStudioBridge", "LegacyStudioBridge", "IXPService", "ImageScreenCaptureService", "IncrementalPatchBuilder", "InputReplayService", "InsertService", "InstanceExtensionsService", "InstanceFileSyncService", "InstanceRegistryService", "IntegrityService", "IntentService", "InternalMessagingService", "InternalMessagingServiceVerifier", "InternalSyncService", "JointsService", "KeyboardService", "KeyframeSequenceProvider", "LanguageService", "Lighting", "LinkingService", "LiveScriptingService", "LiveSyncService", "LocalStorageService", "AppStorageService", "UserStorageService", "LocalizationService", "LodDataService", "LogReporterService", "LogService", "LoginService", "LuaSettings", "LuaWebService", "LuauExpressionService", "LuauScriptAnalyzerService", "MLModelDeliveryService", "MLService", "MarketplaceService", "MatchmakingService", "MaterialGenerationService", "MaterialService", "MemStorageService", "MemoryStoreService", "MessageBusService", "MessagingService", "MetaBreakpointManager", "MicroProfilerService", "ModelInfoService", "ModerationService", "MomentsService", "MouseService", "NetworkClient", "NetworkServer", "NetworkSettings", "NotificationService", "OmniRecommendationsService", "OpenCloudService", "Workspace", "PackageService", "PackageUIService", "Packages", "PartyEmulatorService", "PatchBundlerFileWatch", "PathfindingService", "PerformanceControlService", "PermissionsService", "PhysicsService", "PhysicsSettings", "PinShortcutService", "PlaceAssetIdsService", "PlaceSettings", "PlaceStatsService", "PlacesService", "PlatformCloudStorageService", "PlatformFriendsService", "PlatformLibraries", "PlayerDataService", "PlayerEmulatorService", "PlayerHydrationService", "PlayerViewService", "Players", "PluginConnectionService", "PluginDebugService", "PluginGuiService", "PluginManagementService", "PluginPolicyService", "PointsService", "PolicyService", "PopLatencyService", "Preloaded", "ProceduralBehaviorSchedulerService", "ProcessInstancePhysicsService", "ProjectService", "ProximityPromptService", "PublishService", "QueueService", "RbxAnalyticsService", "RecommendationService", "ReflectionService", "RemoteCommandService", "RemoteCursorService", "RemoteDebuggerServer", "RenderSettings", "ReplicatedFirst", "ReplicatedStorage", "RequestOrchestratorService", "RibbonNotificationService", "RobloxPluginGuiService", "RobloxReplicatedStorage", "RobloxServerStorage", "RolloutValidationService", "RomarkRbxAnalyticsService", "RomarkService", "RtMessagingService", "RunService", "RuntimeContentService", "RuntimeScriptService", "SafetyService", "SceneAnalysisService", "ScriptChangeService", "ScriptCloneWatcher", "ScriptCloneWatcherHelper", "ScriptCommitService", "ScriptContext", "ScriptDebuggerService", "ScriptEditorService", "ScriptProfilerService", "ScriptRegistrationService", "ScriptScannerService", "ScriptService", "Selection", "SelectionHighlightManager", "SerializationService", "ServerScriptService", "ServerStorage", "ServiceVisibilityService", "SessionCheckService", "SessionService", "SharedTableRegistry", "SlimAnimationReplicationService", "SlimDebugSettings", "SlimReplicationService", "SlimService", "SmoothVoxelsUpgraderService", "SocialService", "SoundService", "SoundShimService", "SpawnerService", "StartPageService", "StarterPack", "StarterPlayer", "StartupMessageService", "Stats", "StopWatchReporter", "Studio", "StudioAssetService", "StudioCameraService", "StudioCaptureService", "StudioData", "StudioDeviceEmulatorService", "StudioDeviceSimulatorService", "StudioPublishService", "StudioScriptDebugEventListener", "StudioSdkService", "StudioService", "StudioTestService", "StudioUserService", "StudioWidgetsService", "StylingService", "SystemThemeService", "TaskScheduler", "TeamCreateData", "TeamCreatePublishService", "TeamCreateService", "Teams", "TelemetryService", "TeleportService", "TemporaryCageMeshProvider", "TemporaryScriptService", "TestCoordinatorService", "TestService", "TextBoxService", "TextChatService", "TextService", "TextureGenerationService", "ThirdPartyUserService", "TimerService", "ToastNotificationService", "TouchInputService", "TraceRouteService", "TracerService", "TutorialService", "TweenService", "UGCAvatarService", "UGCValidationService", "UIDragDetectorService", "UniqueIdLookupService", "UnvalidatedAssetService", "UserGameSettings", "UserInputService", "UserService", "VRService", "VRStatusService", "VersionControlService", "VideoCaptureService", "VideoScreenCaptureService", "VideoService", "VirtualInputManager", "VirtualUser", "VisibilityCheckDispatcher", "Visit", "VisualizationModeService", "VoiceChatInternal", "VoiceChatService", "WebSocketService", "WebViewService", "WindowProtocolService"]}
+--#METADATA#{"CREATABLE_INSTANCES": ["AccessoryDescription", "Accoutrement", "Accessory", "Hat", "AdPlacement", "AdPortal", "AdvancedDragger", "Animation", "AnimationBinding", "AnimationGraphDefinition", "CurveAnimation", "KeyframeSequence", "AnimationController", "AnimationNodeDefinition", "AnimationPlayer", "AnimationRigData", "AnimationValueNodeDefinition", "AnimationValueOutputDefinition", "Animator", "Annotation", "WorkspaceAnnotation", "Atmosphere", "Attachment", "Bone", "AudioAnalyzer", "AudioChannelMixer", "AudioChannelSplitter", "AudioChorus", "AudioCompressor", "AudioDeviceInput", "AudioDeviceOutput", "AudioDistortion", "AudioEcho", "AudioEmitter", "AudioEqualizer", "AudioFader", "AudioFilter", "AudioFlanger", "AudioGate", "AudioLimiter", "AudioListener", "AudioPitchShifter", "AudioPlayer", "AudioRecorder", "AudioReverb", "AudioSearchParams", "AudioSpeechToText", "AudioStreamReader", "AudioStreamWriter", "AudioTextToSpeech", "AudioTremolo", "AudioWindSynthesizer", "AvatarAbilityRules", "AvatarAccessoryRules", "AvatarAnimationRules", "AvatarBodyRules", "AvatarClothingRules", "AvatarCollisionRules", "AvatarEffectDescription", "AvatarRules", "Backpack", "RemoteEvent", "UnreliableRemoteEvent", "WrapDeformer", "WrapLayer", "WrapTarget", "Beam", "BindableEvent", "BindableFunction", "BodyAngularVelocity", "BodyForce", "BodyGyro", "BodyPosition", "BodyThrust", "BodyVelocity", "RocketPropulsion", "BodyPartDescription", "Breakpoint", "BodyColors", "CharacterMesh", "Pants", "Shirt", "ShirtGraphic", "Skin", "ClickDetector", "DragDetector", "Clouds", "CompositeValueCurve", "Configuration", "AlignOrientation", "AlignPosition", "AngularVelocity", "AnimationConstraint", "BallSocketConstraint", "HingeConstraint", "LineForce", "LinearVelocity", "PlaneConstraint", "Plane", "RigidConstraint", "RodConstraint", "RopeConstraint", "CylindricalConstraint", "PrismaticConstraint", "SpringConstraint", "Torque", "TorsionSpringConstraint", "UniversalConstraint", "VectorForce", "ControlState", "HumanoidController", "SkateboardController", "VehicleController", "AirController", "ClimbController", "GroundController", "SwimController", "ControllerManager", "CustomEvent", "CustomEventReceiver", "CustomLog", "BlockMesh", "CylinderMesh", "FileMesh", "SpecialMesh", "DataStoreGetOptions", "DataStoreIncrementOptions", "DataStoreOptions", "DataStoreSetOptions", "DebuggerWatch", "Dialog", "DialogChoice", "DigitsRigDescription", "Dragger", "EulerRotationCurve", "ExperienceInviteOptions", "ExplorerFilter", "Explosion", "FaceControls", "CustomFaceControls", "Decal", "Texture", "Hole", "MotorFeature", "FeatureMatchingTable", "Fire", "FloatCurve", "FlyweightService", "CSGDictionaryService", "NonReplicatedCSGDictionaryService", "Folder", "GeneratedFolder", "FollowRotationBoneBehavior", "FollowTwistBoneBehavior", "ForceField", "FunctionalTest", "GetTextBoundsParams", "CanvasGroup", "Frame", "ImageButton", "TextButton", "ImageLabel", "TextLabel", "InputActionLabel", "RelativeGui", "ScrollingFrame", "TextBox", "TextChannelWindow", "VideoDisplay", "VideoFrame", "ViewportFrame", "BillboardGui", "ScreenGui", "GuiMain", "AdGui", "SurfaceGui", "FloorWire", "SelectionBox", "BoxHandleAdornment", "ConeHandleAdornment", "CylinderHandleAdornment", "ImageHandleAdornment", "LineHandleAdornment", "PyramidHandleAdornment", "SphereHandleAdornment", "WireframeHandleAdornment", "ParabolaAdornment", "SelectionSphere", "ArcHandles", "Handles", "SurfaceSelection", "SelectionPartLasso", "SelectionPointLasso", "Path2D", "HapticEffect", "HeightmapImporterService", "HiddenSurfaceRemovalAsset", "Highlight", "Humanoid", "HumanoidDescription", "HumanoidRigDescription", "IKControl", "InputAction", "InputBinding", "InputContext", "InternalSyncItem", "RotateP", "RotateV", "Glue", "ManualGlue", "ManualWeld", "Motor", "Motor6D", "Rotate", "Snap", "VelocityMotor", "Weld", "Keyframe", "KeyframeMarker", "PointLight", "SpotLight", "SurfaceLight", "LocalizationTable", "AuroraScript", "Script", "LocalScript", "ModuleScript", "MakeupDescription", "MarkerCurve", "MaterialVariant", "MemoryStoreService", "Message", "Hint", "NavigationGenerator", "NavigationLink", "NavigationMeshConfiguration", "NavigationModifier", "NoCollisionConstraint", "Noise", "OperationGraph", "CornerWedgePart", "Part", "FlagStand", "Seat", "SkateboardPlatform", "SpawnLocation", "WedgePart", "MeshPart", "PartOperation", "IntersectOperation", "NegateOperation", "UnionOperation", "TrussPart", "VehicleSeat", "Camera", "ViewportCamera", "Model", "Actor", "HopperBin", "Tool", "Flag", "ProceduralModel", "WorldModel", "PartOperationAsset", "ParticleEmitter", "ParticleEmitter2D", "Path3D", "PathfindingLink", "PathfindingModifier", "Player", "PlayerRole", "PluginAction", "PluginCapabilities", "NumberPose", "Pose", "BloomEffect", "BlurEffect", "ColorCorrectionEffect", "ColorGradingEffect", "DepthOfFieldEffect", "SunRaysEffect", "ProximityPrompt", "ProximityPromptService", "RTAnimationTracker", "RealtimeMedia", "ReflectionMetadata", "ReflectionMetadataCallbacks", "ReflectionMetadataClasses", "ReflectionMetadataEnums", "ReflectionMetadataEvents", "ReflectionMetadataFunctions", "ReflectionMetadataClass", "ReflectionMetadataEnum", "ReflectionMetadataEnumItem", "ReflectionMetadataMember", "ReflectionMetadataProperties", "ReflectionMetadataYieldFunctions", "RemoteFunction", "RenderingTest", "RotationCurve", "AtmosphereSensor", "BuoyancySensor", "ControllerPartSensor", "FluidForceSensor", "PhysicsActivitySensor", "Sky", "Smoke", "Sound", "ChorusSoundEffect", "CompressorSoundEffect", "DistortionSoundEffect", "EchoSoundEffect", "EqualizerSoundEffect", "FlangeSoundEffect", "PitchShiftSoundEffect", "ReverbSoundEffect", "TremoloSoundEffect", "SoundGroup", "Sparkles", "StandalonePluginScripts", "StarterGear", "StateMachineDefinition", "StateMachineTransitionDefinition", "StudioAttachment", "StudioCallout", "StyleRule", "StyleSheet", "StyleDerive", "StyleLink", "StyleQuery", "SurfaceAppearance", "Team", "TeleportOptions", "TerrainDetail", "TerrainRegion", "TestService", "TextChannel", "TextChatCommand", "TextChatMessageProperties", "BubbleChatMessageProperties", "TextDocument", "TextGenerator", "TrackerStreamAnimation", "Trail", "Tween", "UIBlur", "UIAspectRatioConstraint", "UISizeConstraint", "UITextSizeConstraint", "UICorner", "UIDragDetector", "UIFlexItem", "UIGradient", "UIGridLayout", "UIListLayout", "UIPageLayout", "UITableLayout", "UIPadding", "UIScale", "UIShadow", "UIStroke", "BinaryStringValue", "BoolValue", "BrickColorValue", "CFrameValue", "Color3Value", "DoubleConstrainedValue", "IntConstrainedValue", "IntValue", "NumberValue", "ObjectValue", "RayValue", "StringValue", "Vector3Value", "ValueCurve", "Vector3Curve", "VideoDeviceInput", "VideoPlayer", "VirtualInputManager", "VisualizationMode", "VisualizationModeCategory", "WeldConstraint", "Wire", "WrapTextureTransfer"], "SERVICES": ["AccountService", "AchievementService", "ActivityHistoryEventService", "AdService", "AnalyticsService", "AnimatedImageService", "AnimationClipProvider", "AnimationFromVideoCreatorService", "AnimationFromVideoCreatorStudioService", "AnnotationsService", "AppAgeSignalsService", "AppLifecycleObserverService", "AppRatingPromptService", "AppUpdateService", "AssetCounterService", "AssetDeliveryProxy", "AssetImportService", "AssetManagerService", "AssetQualityService", "AssetService", "AudioFocusService", "AuroraScriptService", "AuroraService", "AuthService", "AvatarChatService", "AvatarCreationService", "AvatarEditorService", "AvatarImportService", "AvatarSettings", "BackendReplicatedStorage", "BackendServerScriptService", "BackendServerStorage", "BadgeService", "CoreGui", "StarterGui", "BranchService", "BrowserService", "BugReporterService", "CacheableContentProvider", "HSRDataContentProvider", "MeshContentProvider", "SlimContentProvider", "SolidModelContentProvider", "WrapContentProvider", "CallingService", "CalloutService", "CaptureService", "ChangeHistoryService", "ChangeHistoryStreamingService", "Chat", "ClientStorageService", "CloudCRUDService", "CloudClientService", "CloudExecutionService", "ClusterPacketCache", "CollaboratorsService", "CollectionService", "CommerceService", "ComputeFunctionEditingService", "ComputeFunctionService", "ConfigService", "ConfigureServerService", "ConnectivityService", "ContentProvider", "ContextActionService", "ControllerService", "CookiesService", "CoreGuiConfiguration", "CorePackages", "CoreScriptDebuggingManagerHelper", "CoreScriptSyncService", "CreationDBService", "CreatorStoreService", "CrossDMCommandService", "CrossDMScriptChangeListener", "DataModelChangeLogService", "DataStoreService", "Debris", "DebugSettings", "DebuggablePluginWatcher", "DebuggerConnectionManager", "DebuggerManager", "DebuggerUIService", "DeferredAssetManagerService", "DesignFoundationsService", "DeviceDisplayService", "DeviceIdService", "DraftsService", "DraggerService", "EditableService", "EditorSourceService", "EncodingService", "EventIngestService", "ExampleV2Service", "ExperienceAuthService", "ExperienceNotificationService", "ExperienceService", "ExperienceStateCaptureService", "ExperienceStateRecordingService", "ExplorerServiceVisibilityService", "ExternalIdentityService", "FaceAnimatorService", "FacialAgeEstimationService", "FacialAnimationRecordingService", "FacialAnimationStreamingServiceV2", "FeatureMatchingService", "FeatureRestrictionManager", "FileManagerService", "FilePickerService", "FileSyncReplicationService", "FlagStandService", "FlyweightService", "CSGDictionaryService", "NonReplicatedCSGDictionaryService", "FriendService", "FriendsCallingService", "GameDownloaderService", "GamePassService", "GameSettings", "GamepadService", "GenerationService", "GenericChallengeService", "Geometry", "GeometryService", "GongService", "GroupService", "GuiService", "GuidRegistryService", "HapticService", "HarmonyService", "HeapProfilerService", "HeatmapQueryService", "HeatmapService", "HeightmapImporterService", "HiddenPlayerService", "Hopper", "HttpRbxApiService", "HttpService", "ILegacyStudioBridge", "LegacyStudioBridge", "IXPService", "ImageScreenCaptureService", "IncrementalPatchBuilder", "InputDebugService", "InputReplayService", "InsertService", "InstanceExtensionsService", "InstanceFileSyncService", "InstanceRegistryService", "IntegrityService", "IntentService", "InternalMessagingService", "InternalMessagingServiceVerifier", "InternalSyncService", "JointsService", "KeyboardService", "KeyframeSequenceProvider", "LanguageService", "Lighting", "LinkedInstanceService", "LinkingService", "LiveScriptingService", "LiveSyncService", "LoadedFileService", "LocalStorageService", "AppStorageService", "UserStorageService", "LocalizationService", "LodDataService", "LogReporterService", "LogService", "LoginService", "LuaSettings", "LuaWebService", "LuauExpressionService", "LuauScriptAnalyzerService", "MLModelDeliveryService", "MLService", "MarketplaceService", "MatchmakingService", "MaterialGenerationService", "MaterialService", "MemStorageService", "MemoryStoreService", "MessageBusService", "MessagingService", "MetaBreakpointManager", "MicroProfilerService", "ModelInfoService", "ModerationService", "MomentsService", "MouseService", "NavigationService", "NetworkClient", "NetworkServer", "NetworkSettings", "NotificationService", "OmniRecommendationsService", "OpenCloudService", "Workspace", "PackageService", "PackageUIService", "Packages", "PartyEmulatorService", "PatchBundlerFileWatch", "PathfindingService", "PerformanceControlService", "PermissionsService", "PhysicsService", "PhysicsSettings", "PinShortcutService", "PlaceAssetIdsService", "PlaceSettings", "PlaceStatsService", "PlacesService", "PlatformCloudStorageService", "PlatformFriendsService", "PlatformLibraries", "PlayerDataService", "PlayerEmulatorService", "PlayerHydrationService", "PlayerViewService", "Players", "PluginConnectionService", "PluginDebugService", "PluginGuiService", "PluginManagementService", "PluginPolicyService", "PluginService", "PointsService", "PolicyService", "PopLatencyService", "Preloaded", "ProceduralBehaviorSchedulerService", "ProcessInstancePhysicsService", "ProjectService", "ProximityPromptService", "PublishService", "QueueService", "RbxAnalyticsService", "RecommendationService", "ReflectionService", "RemoteCommandService", "RemoteCursorService", "RemoteDebuggerServer", "RenderSettings", "ReplicatedFirst", "ReplicatedStorage", "RequestOrchestratorService", "RibbonNotificationService", "RobloxPluginGuiService", "RobloxReplicatedStorage", "RobloxServerStorage", "RolloutValidationService", "RomarkRbxAnalyticsService", "RomarkService", "RtMessagingService", "RunService", "RuntimeContentService", "RuntimeScriptService", "SafetyService", "SceneAnalysisService", "ScriptChangeService", "ScriptCloneWatcher", "ScriptCloneWatcherHelper", "ScriptCommitService", "ScriptContext", "ScriptDebuggerService", "ScriptDiagnosticsService", "ScriptEditorService", "ScriptProfilerService", "ScriptRegistrationService", "ScriptScannerService", "ScriptService", "Selection", "SelectionHighlightManager", "SerializationService", "ServerScriptService", "ServerStorage", "ServiceVisibilityService", "SessionCheckService", "SessionService", "SessionStorage", "SharedTableRegistry", "SlimAnimationReplicationService", "SlimDebugSettings", "SlimReplicationService", "SlimService", "SmoothVoxelsUpgraderService", "SocialService", "SoundService", "SoundShimService", "SpawnerService", "StartPageService", "StarterPack", "StarterPlayer", "StartupMessageService", "Stats", "StopWatchReporter", "Studio", "StudioAssetService", "StudioCameraService", "StudioCaptureService", "StudioData", "StudioDeviceEmulatorService", "StudioDeviceSimulatorService", "StudioPublishService", "StudioScriptDebugEventListener", "StudioSdkService", "StudioService", "StudioTestService", "StudioUserService", "StudioWidgetsService", "StylingService", "SystemThemeService", "TaskScheduler", "TeamCreateData", "TeamCreatePublishService", "TeamCreateService", "Teams", "TelemetryService", "TeleportService", "TemporaryCageMeshProvider", "TemporaryScriptService", "TestCoordinatorService", "TestService", "TextBoxService", "TextChatService", "TextService", "TextureGenerationService", "ThirdPartyUserService", "TimerService", "ToastNotificationService", "TouchInputService", "TraceRouteService", "TracerService", "TutorialService", "TweenService", "UGCAvatarService", "UGCValidationService", "UIDragDetectorService", "UniqueIdLookupService", "UnvalidatedAssetService", "UserGameSettings", "UserInputService", "UserService", "VRService", "VRStatusService", "VersionControlService", "VideoCaptureService", "VideoScreenCaptureService", "VideoService", "VirtualFileSystem", "VirtualInputManager", "VirtualUser", "VisibilityCheckDispatcher", "Visit", "VisualizationModeService", "VoiceChatInternal", "VoiceChatService", "WebSocketService", "WebViewService", "WindowProtocolService"]}
 
 
 type ContentId = string
@@ -44,6 +44,10 @@ declare utf8: {
 }
 
 declare function warn<T...>(...: T...)
+
+-- FIXME: This type is not entirely correct - `loadstring` returns a function or
+-- (nil, string).
+declare function loadstring<A...>(src: string, chunkname: string?): (((A...) -> any)?, string?)
 
 @[deprecated { use = "task.spawn" }]
 declare function spawn(callback: (dt: number, gt: number) -> ())
@@ -105,6 +109,15 @@ declare extern type EnumAccessoryType_INTERNAL extends Enum with
 	function GetEnumItems(self): { EnumAccessoryType }
 	function FromName(self, Name: string): EnumAccessoryType?
 	function FromValue(self, Value: number): EnumAccessoryType?
+end
+declare extern type EnumAccountLinkAvailability extends EnumItem with end
+declare extern type EnumAccountLinkAvailability_INTERNAL extends Enum with
+	Available: EnumAccountLinkAvailability
+	DeviceIneligible: EnumAccountLinkAvailability
+	PlayerIneligible: EnumAccountLinkAvailability
+	function GetEnumItems(self): { EnumAccountLinkAvailability }
+	function FromName(self, Name: string): EnumAccountLinkAvailability?
+	function FromValue(self, Value: number): EnumAccountLinkAvailability?
 end
 declare extern type EnumActionOnAutoResumeSync extends EnumItem with end
 declare extern type EnumActionOnAutoResumeSync_INTERNAL extends Enum with
@@ -461,6 +474,7 @@ declare extern type EnumAnimationNodeType_INTERNAL extends Enum with
 	Blend1DNode: EnumAnimationNodeType
 	Blend2DNode: EnumAnimationNodeType
 	ClipNode: EnumAnimationNodeType
+	CompositeNode: EnumAnimationNodeType
 	GraphOutput: EnumAnimationNodeType
 	InvalidNode: EnumAnimationNodeType
 	MaskNode: EnumAnimationNodeType
@@ -1357,6 +1371,15 @@ declare extern type EnumCameraPanMode_INTERNAL extends Enum with
 	function FromName(self, Name: string): EnumCameraPanMode?
 	function FromValue(self, Value: number): EnumCameraPanMode?
 end
+declare extern type EnumCameraRotateCursorLock extends EnumItem with end
+declare extern type EnumCameraRotateCursorLock_INTERNAL extends Enum with
+	BothModes: EnumCameraRotateCursorLock
+	FpsOnly: EnumCameraRotateCursorLock
+	Never: EnumCameraRotateCursorLock
+	function GetEnumItems(self): { EnumCameraRotateCursorLock }
+	function FromName(self, Name: string): EnumCameraRotateCursorLock?
+	function FromValue(self, Value: number): EnumCameraRotateCursorLock?
+end
 declare extern type EnumCameraSpeedAdjustBinding extends EnumItem with end
 declare extern type EnumCameraSpeedAdjustBinding_INTERNAL extends Enum with
 	AltScroll: EnumCameraSpeedAdjustBinding
@@ -1859,6 +1882,7 @@ declare extern type EnumConnectionError_INTERNAL extends Enum with
 	ScreentimeLockoutKick: EnumConnectionError
 	SecurityKeyMismatch: EnumConnectionError
 	ServerEmpty: EnumConnectionError
+	ServerOutOfMemory: EnumConnectionError
 	ServerShutdown: EnumConnectionError
 	TeleportErrors: EnumConnectionError
 	TeleportFailure: EnumConnectionError
@@ -1881,6 +1905,26 @@ declare extern type EnumConnectionState_INTERNAL extends Enum with
 	function GetEnumItems(self): { EnumConnectionState }
 	function FromName(self, Name: string): EnumConnectionState?
 	function FromValue(self, Value: number): EnumConnectionState?
+end
+declare extern type EnumContentExportFormat extends EnumItem with end
+declare extern type EnumContentExportFormat_INTERNAL extends Enum with
+	Gltf: EnumContentExportFormat
+	Obj: EnumContentExportFormat
+	function GetEnumItems(self): { EnumContentExportFormat }
+	function FromName(self, Name: string): EnumContentExportFormat?
+	function FromValue(self, Value: number): EnumContentExportFormat?
+end
+declare extern type EnumContentExportIssue extends EnumItem with end
+declare extern type EnumContentExportIssue_INTERNAL extends Enum with
+	BonesCollapsed: EnumContentExportIssue
+	GeometryUnavailable: EnumContentExportIssue
+	InvalidSkinningData: EnumContentExportIssue
+	PermissionNotGranted: EnumContentExportIssue
+	SkinningUnavailable: EnumContentExportIssue
+	TextureUnavailable: EnumContentExportIssue
+	function GetEnumItems(self): { EnumContentExportIssue }
+	function FromName(self, Name: string): EnumContentExportIssue?
+	function FromValue(self, Value: number): EnumContentExportIssue?
 end
 declare extern type EnumContentSourceType extends EnumItem with end
 declare extern type EnumContentSourceType_INTERNAL extends Enum with
@@ -2328,8 +2372,10 @@ declare extern type EnumDistanceAttenuationMode_INTERNAL extends Enum with
 end
 declare extern type EnumDomainType extends EnumItem with end
 declare extern type EnumDomainType_INTERNAL extends Enum with
-	EXPERIENCE: EnumDomainType
-	OAUTH: EnumDomainType
+	Experience: EnumDomainType
+	Global: EnumDomainType
+	Group: EnumDomainType
+	OAuth: EnumDomainType
 	function GetEnumItems(self): { EnumDomainType }
 	function FromName(self, Name: string): EnumDomainType?
 	function FromValue(self, Value: number): EnumDomainType?
@@ -2477,6 +2523,7 @@ declare extern type EnumEngagementLevel_INTERNAL extends Enum with
 end
 declare extern type EnumEngineFolder extends EnumItem with end
 declare extern type EnumEngineFolder_INTERNAL extends Enum with
+	ClientSettings: EnumEngineFolder
 	Logs: EnumEngineFolder
 	Screenshots: EnumEngineFolder
 	Videos: EnumEngineFolder
@@ -3542,6 +3589,7 @@ end
 declare extern type EnumInputActionType extends EnumItem with end
 declare extern type EnumInputActionType_INTERNAL extends Enum with
 	Bool: EnumInputActionType
+	CFrame: EnumInputActionType
 	Direction1D: EnumInputActionType
 	Direction2D: EnumInputActionType
 	Direction3D: EnumInputActionType
@@ -3605,6 +3653,7 @@ declare extern type EnumInternalVideoUsage_INTERNAL extends Enum with
 	Default: EnumInternalVideoUsage
 	FeatureTileAd: EnumInternalVideoUsage
 	HomeCarousel: EnumInternalVideoUsage
+	InterstitialAd: EnumInternalVideoUsage
 	WatchPage: EnumInternalVideoUsage
 	function GetEnumItems(self): { EnumInternalVideoUsage }
 	function FromName(self, Name: string): EnumInternalVideoUsage?
@@ -3725,6 +3774,7 @@ declare extern type EnumKeyCode_INTERNAL extends Enum with
 	Five: EnumKeyCode
 	Four: EnumKeyCode
 	G: EnumKeyCode
+	Gravity: EnumKeyCode
 	GreaterThan: EnumKeyCode
 	H: EnumKeyCode
 	Hash: EnumKeyCode
@@ -3762,6 +3812,7 @@ declare extern type EnumKeyCode_INTERNAL extends Enum with
 	LeftShift: EnumKeyCode
 	LeftSuper: EnumKeyCode
 	LessThan: EnumKeyCode
+	LinearAcceleration: EnumKeyCode
 	M: EnumKeyCode
 	Menu: EnumKeyCode
 	Minus: EnumKeyCode
@@ -3789,6 +3840,8 @@ declare extern type EnumKeyCode_INTERNAL extends Enum with
 	Percent: EnumKeyCode
 	Period: EnumKeyCode
 	Pipe: EnumKeyCode
+	PitchRate: EnumKeyCode
+	PitchTilt: EnumKeyCode
 	Plus: EnumKeyCode
 	Power: EnumKeyCode
 	Print: EnumKeyCode
@@ -3807,6 +3860,9 @@ declare extern type EnumKeyCode_INTERNAL extends Enum with
 	RightParenthesis: EnumKeyCode
 	RightShift: EnumKeyCode
 	RightSuper: EnumKeyCode
+	RollRate: EnumKeyCode
+	RollTilt: EnumKeyCode
+	RotationRate: EnumKeyCode
 	S: EnumKeyCode
 	ScrollLock: EnumKeyCode
 	Semicolon: EnumKeyCode
@@ -3814,6 +3870,7 @@ declare extern type EnumKeyCode_INTERNAL extends Enum with
 	Six: EnumKeyCode
 	Slash: EnumKeyCode
 	Space: EnumKeyCode
+	SpatialOrientation: EnumKeyCode
 	SysReq: EnumKeyCode
 	T: EnumKeyCode
 	Tab: EnumKeyCode
@@ -3939,6 +3996,7 @@ declare extern type EnumKeyCode_INTERNAL extends Enum with
 	World95: EnumKeyCode
 	X: EnumKeyCode
 	Y: EnumKeyCode
+	YawRate: EnumKeyCode
 	Z: EnumKeyCode
 	Zero: EnumKeyCode
 	function GetEnumItems(self): { EnumKeyCode }
@@ -4010,6 +4068,14 @@ declare extern type EnumLexemeType_INTERNAL extends Enum with
 	function GetEnumItems(self): { EnumLexemeType }
 	function FromName(self, Name: string): EnumLexemeType?
 	function FromValue(self, Value: number): EnumLexemeType?
+end
+declare extern type EnumLightAttenuationMode extends EnumItem with end
+declare extern type EnumLightAttenuationMode_INTERNAL extends Enum with
+	Legacy: EnumLightAttenuationMode
+	Realistic: EnumLightAttenuationMode
+	function GetEnumItems(self): { EnumLightAttenuationMode }
+	function FromName(self, Name: string): EnumLightAttenuationMode?
+	function FromValue(self, Value: number): EnumLightAttenuationMode?
 end
 declare extern type EnumLightingStyle extends EnumItem with end
 declare extern type EnumLightingStyle_INTERNAL extends Enum with
@@ -4265,6 +4331,27 @@ declare extern type EnumMembershipType_INTERNAL extends Enum with
 	function FromName(self, Name: string): EnumMembershipType?
 	function FromValue(self, Value: number): EnumMembershipType?
 end
+declare extern type EnumMemoryPressure extends EnumItem with end
+declare extern type EnumMemoryPressure_INTERNAL extends Enum with
+	Critical: EnumMemoryPressure
+	Normal: EnumMemoryPressure
+	Severe: EnumMemoryPressure
+	function GetEnumItems(self): { EnumMemoryPressure }
+	function FromName(self, Name: string): EnumMemoryPressure?
+	function FromValue(self, Value: number): EnumMemoryPressure?
+end
+declare extern type EnumMergeConflictType extends EnumItem with end
+declare extern type EnumMergeConflictType_INTERNAL extends Enum with
+	Cycle: EnumMergeConflictType
+	DanglingParent: EnumMergeConflictType
+	DanglingReference: EnumMergeConflictType
+	DivergedProperty: EnumMergeConflictType
+	PropertyConsistency: EnumMergeConflictType
+	RemovedModifiedInstance: EnumMergeConflictType
+	function GetEnumItems(self): { EnumMergeConflictType }
+	function FromName(self, Name: string): EnumMergeConflictType?
+	function FromValue(self, Value: number): EnumMergeConflictType?
+end
 declare extern type EnumMergeResolution extends EnumItem with end
 declare extern type EnumMergeResolution_INTERNAL extends Enum with
 	Manual: EnumMergeResolution
@@ -4280,6 +4367,7 @@ declare extern type EnumMergeStatus_INTERNAL extends Enum with
 	Loading: EnumMergeStatus
 	Merging: EnumMergeStatus
 	None: EnumMergeStatus
+	Recovering: EnumMergeStatus
 	function GetEnumItems(self): { EnumMergeStatus }
 	function FromName(self, Name: string): EnumMergeStatus?
 	function FromValue(self, Value: number): EnumMergeStatus?
@@ -4422,17 +4510,13 @@ declare extern type EnumModerationResultCategory_INTERNAL extends Enum with
 end
 declare extern type EnumModerationResultLabel extends EnumItem with end
 declare extern type EnumModerationResultLabel_INTERNAL extends Enum with
-	ChildExploitation: EnumModerationResultLabel
-	DiscriminationSlursAndHateSpeech: EnumModerationResultLabel
-	IllegalAndRegulatedGoodsAndActivities: EnumModerationResultLabel
+	Bullying: EnumModerationResultLabel
+	Discrimination: EnumModerationResultLabel
+	HighSeverity: EnumModerationResultLabel
 	Other: EnumModerationResultLabel
 	Profanity: EnumModerationResultLabel
-	RealWorldSensitiveEvents: EnumModerationResultLabel
-	RomanticAndSexualContent: EnumModerationResultLabel
-	SuicideSelfInjuryAndHarmfulBehavior: EnumModerationResultLabel
-	TerrorismAndViolentExtremism: EnumModerationResultLabel
-	ThreatsBullyingAndHarassment: EnumModerationResultLabel
-	ViolentContentAndGore: EnumModerationResultLabel
+	RomanticOrSexual: EnumModerationResultLabel
+	Violence: EnumModerationResultLabel
 	function GetEnumItems(self): { EnumModerationResultLabel }
 	function FromName(self, Name: string): EnumModerationResultLabel?
 	function FromValue(self, Value: number): EnumModerationResultLabel?
@@ -4494,6 +4578,46 @@ declare extern type EnumNameOcclusion_INTERNAL extends Enum with
 	function GetEnumItems(self): { EnumNameOcclusion }
 	function FromName(self, Name: string): EnumNameOcclusion?
 	function FromValue(self, Value: number): EnumNameOcclusion?
+end
+declare extern type EnumNavigationGenerationScope extends EnumItem with end
+declare extern type EnumNavigationGenerationScope_INTERNAL extends Enum with
+	Agent: EnumNavigationGenerationScope
+	All: EnumNavigationGenerationScope
+	Include: EnumNavigationGenerationScope
+	function GetEnumItems(self): { EnumNavigationGenerationScope }
+	function FromName(self, Name: string): EnumNavigationGenerationScope?
+	function FromValue(self, Value: number): EnumNavigationGenerationScope?
+end
+declare extern type EnumNavigationModifierMode extends EnumItem with end
+declare extern type EnumNavigationModifierMode_INTERNAL extends Enum with
+	Excluded: EnumNavigationModifierMode
+	Ignored: EnumNavigationModifierMode
+	Obstacle: EnumNavigationModifierMode
+	function GetEnumItems(self): { EnumNavigationModifierMode }
+	function FromName(self, Name: string): EnumNavigationModifierMode?
+	function FromValue(self, Value: number): EnumNavigationModifierMode?
+end
+declare extern type EnumNavigationPathFollowerStatus extends EnumItem with end
+declare extern type EnumNavigationPathFollowerStatus_INTERNAL extends Enum with
+	Arrived: EnumNavigationPathFollowerStatus
+	Failed: EnumNavigationPathFollowerStatus
+	Ready: EnumNavigationPathFollowerStatus
+	TraversingLink: EnumNavigationPathFollowerStatus
+	TraversingPath: EnumNavigationPathFollowerStatus
+	Waiting: EnumNavigationPathFollowerStatus
+	function GetEnumItems(self): { EnumNavigationPathFollowerStatus }
+	function FromName(self, Name: string): EnumNavigationPathFollowerStatus?
+	function FromValue(self, Value: number): EnumNavigationPathFollowerStatus?
+end
+declare extern type EnumNavigationPathStatus extends EnumItem with end
+declare extern type EnumNavigationPathStatus_INTERNAL extends Enum with
+	Canceled: EnumNavigationPathStatus
+	Complete: EnumNavigationPathStatus
+	InvalidStart: EnumNavigationPathStatus
+	Partial: EnumNavigationPathStatus
+	function GetEnumItems(self): { EnumNavigationPathStatus }
+	function FromName(self, Name: string): EnumNavigationPathStatus?
+	function FromValue(self, Value: number): EnumNavigationPathStatus?
 end
 declare extern type EnumNegateOperationHiddenHistory extends EnumItem with end
 declare extern type EnumNegateOperationHiddenHistory_INTERNAL extends Enum with
@@ -4975,6 +5099,14 @@ declare extern type EnumPlayerPlatformSpenderStatus_INTERNAL extends Enum with
 	function FromName(self, Name: string): EnumPlayerPlatformSpenderStatus?
 	function FromValue(self, Value: number): EnumPlayerPlatformSpenderStatus?
 end
+declare extern type EnumPlayerPresence extends EnumItem with end
+declare extern type EnumPlayerPresence_INTERNAL extends Enum with
+	Connected: EnumPlayerPresence
+	Loading: EnumPlayerPresence
+	function GetEnumItems(self): { EnumPlayerPresence }
+	function FromName(self, Name: string): EnumPlayerPresence?
+	function FromValue(self, Value: number): EnumPlayerPresence?
+end
 declare extern type EnumPluginConnectionTargetType extends EnumItem with end
 declare extern type EnumPluginConnectionTargetType_INTERNAL extends Enum with
 	Edit: EnumPluginConnectionTargetType
@@ -5126,6 +5258,18 @@ declare extern type EnumProjectionType_INTERNAL extends Enum with
 	function GetEnumItems(self): { EnumProjectionType }
 	function FromName(self, Name: string): EnumProjectionType?
 	function FromValue(self, Value: number): EnumProjectionType?
+end
+declare extern type EnumPromptAccountLinkResult extends EnumItem with end
+declare extern type EnumPromptAccountLinkResult_INTERNAL extends Enum with
+	DeviceIneligible: EnumPromptAccountLinkResult
+	ExperienceIneligible: EnumPromptAccountLinkResult
+	ExternalFlowStarted: EnumPromptAccountLinkResult
+	Failed: EnumPromptAccountLinkResult
+	InExperienceFlowClosed: EnumPromptAccountLinkResult
+	PlayerIneligible: EnumPromptAccountLinkResult
+	function GetEnumItems(self): { EnumPromptAccountLinkResult }
+	function FromName(self, Name: string): EnumPromptAccountLinkResult?
+	function FromValue(self, Value: number): EnumPromptAccountLinkResult?
 end
 declare extern type EnumPromptCreateAssetResult extends EnumItem with end
 declare extern type EnumPromptCreateAssetResult_INTERNAL extends Enum with
@@ -6092,6 +6236,17 @@ declare extern type EnumSizeConstraint_INTERNAL extends Enum with
 	function FromName(self, Name: string): EnumSizeConstraint?
 	function FromValue(self, Value: number): EnumSizeConstraint?
 end
+declare extern type EnumSlimEligibilityProblemType extends EnumItem with end
+declare extern type EnumSlimEligibilityProblemType_INTERNAL extends Enum with
+	AncestorIsSlimEnabled: EnumSlimEligibilityProblemType
+	CsgMissingAssetId: EnumSlimEligibilityProblemType
+	HasHumanoid: EnumSlimEligibilityProblemType
+	PartNotAnchored: EnumSlimEligibilityProblemType
+	Unknown: EnumSlimEligibilityProblemType
+	function GetEnumItems(self): { EnumSlimEligibilityProblemType }
+	function FromName(self, Name: string): EnumSlimEligibilityProblemType?
+	function FromValue(self, Value: number): EnumSlimEligibilityProblemType?
+end
 declare extern type EnumSlimTintMode extends EnumItem with end
 declare extern type EnumSlimTintMode_INTERNAL extends Enum with
 	ContentId: EnumSlimTintMode
@@ -6275,6 +6430,15 @@ declare extern type EnumStudioAction_INTERNAL extends Enum with
 	function GetEnumItems(self): { EnumStudioAction }
 	function FromName(self, Name: string): EnumStudioAction?
 	function FromValue(self, Value: number): EnumStudioAction?
+end
+declare extern type EnumStudioCameraMode extends EnumItem with end
+declare extern type EnumStudioCameraMode_INTERNAL extends Enum with
+	Adaptive: EnumStudioCameraMode
+	FirstPerson: EnumStudioCameraMode
+	Orbit: EnumStudioCameraMode
+	function GetEnumItems(self): { EnumStudioCameraMode }
+	function FromName(self, Name: string): EnumStudioCameraMode?
+	function FromValue(self, Value: number): EnumStudioCameraMode?
 end
 declare extern type EnumStudioCaptureBufferStatus extends EnumItem with end
 declare extern type EnumStudioCaptureBufferStatus_INTERNAL extends Enum with
@@ -6634,6 +6798,15 @@ declare extern type EnumSwipeDirection_INTERNAL extends Enum with
 	function FromName(self, Name: string): EnumSwipeDirection?
 	function FromValue(self, Value: number): EnumSwipeDirection?
 end
+declare extern type EnumSyncConflictResolution extends EnumItem with end
+declare extern type EnumSyncConflictResolution_INTERNAL extends Enum with
+	Abort: EnumSyncConflictResolution
+	KeepDisk: EnumSyncConflictResolution
+	KeepStudio: EnumSyncConflictResolution
+	function GetEnumItems(self): { EnumSyncConflictResolution }
+	function FromName(self, Name: string): EnumSyncConflictResolution?
+	function FromValue(self, Value: number): EnumSyncConflictResolution?
+end
 declare extern type EnumSystemThemeValue extends EnumItem with end
 declare extern type EnumSystemThemeValue_INTERNAL extends Enum with
 	dark: EnumSystemThemeValue
@@ -6812,10 +6985,12 @@ declare extern type EnumTerrainSolidMergeOperation_INTERNAL extends Enum with
 end
 declare extern type EnumTestCaseStatus extends EnumItem with end
 declare extern type EnumTestCaseStatus_INTERNAL extends Enum with
+	Cancelled: EnumTestCaseStatus
 	Fail: EnumTestCaseStatus
 	Pass: EnumTestCaseStatus
 	Skipped: EnumTestCaseStatus
 	TimedOut: EnumTestCaseStatus
+	Unsupported: EnumTestCaseStatus
 	function GetEnumItems(self): { EnumTestCaseStatus }
 	function FromName(self, Name: string): EnumTestCaseStatus?
 	function FromValue(self, Value: number): EnumTestCaseStatus?
@@ -6837,6 +7012,15 @@ declare extern type EnumTextChannelDisplayMode_INTERNAL extends Enum with
 	function GetEnumItems(self): { EnumTextChannelDisplayMode }
 	function FromName(self, Name: string): EnumTextChannelDisplayMode?
 	function FromValue(self, Value: number): EnumTextChannelDisplayMode?
+end
+declare extern type EnumTextChatCommandMatchMode extends EnumItem with end
+declare extern type EnumTextChatCommandMatchMode_INTERNAL extends Enum with
+	Exact: EnumTextChatCommandMatchMode
+	StartsWith: EnumTextChatCommandMatchMode
+	WholeWord: EnumTextChatCommandMatchMode
+	function GetEnumItems(self): { EnumTextChatCommandMatchMode }
+	function FromName(self, Name: string): EnumTextChatCommandMatchMode?
+	function FromValue(self, Value: number): EnumTextChatCommandMatchMode?
 end
 declare extern type EnumTextChatMessageStatus extends EnumItem with end
 declare extern type EnumTextChatMessageStatus_INTERNAL extends Enum with
@@ -6872,6 +7056,7 @@ declare extern type EnumTextFilterContext_INTERNAL extends Enum with
 end
 declare extern type EnumTextInputType extends EnumItem with end
 declare extern type EnumTextInputType_INTERNAL extends Enum with
+	AlphanumericCode: EnumTextInputType
 	Default: EnumTextInputType
 	Email: EnumTextInputType
 	NewPassword: EnumTextInputType
@@ -7241,6 +7426,15 @@ declare extern type EnumUIFlexMode_INTERNAL extends Enum with
 	function FromName(self, Name: string): EnumUIFlexMode?
 	function FromValue(self, Value: number): EnumUIFlexMode?
 end
+declare extern type EnumUIInteractionMode extends EnumItem with end
+declare extern type EnumUIInteractionMode_INTERNAL extends Enum with
+	AllowUserChoice: EnumUIInteractionMode
+	FocusSelection: EnumUIInteractionMode
+	VirtualCursor: EnumUIInteractionMode
+	function GetEnumItems(self): { EnumUIInteractionMode }
+	function FromName(self, Name: string): EnumUIInteractionMode?
+	function FromValue(self, Value: number): EnumUIInteractionMode?
+end
 declare extern type EnumUITheme extends EnumItem with end
 declare extern type EnumUITheme_INTERNAL extends Enum with
 	Dark: EnumUITheme
@@ -7604,6 +7798,14 @@ declare extern type EnumVirtualCursorMode_INTERNAL extends Enum with
 	function FromName(self, Name: string): EnumVirtualCursorMode?
 	function FromValue(self, Value: number): EnumVirtualCursorMode?
 end
+declare extern type EnumVirtualFileAccessMode extends EnumItem with end
+declare extern type EnumVirtualFileAccessMode_INTERNAL extends Enum with
+	Read: EnumVirtualFileAccessMode
+	ReadWrite: EnumVirtualFileAccessMode
+	function GetEnumItems(self): { EnumVirtualFileAccessMode }
+	function FromName(self, Name: string): EnumVirtualFileAccessMode?
+	function FromValue(self, Value: number): EnumVirtualFileAccessMode?
+end
 declare extern type EnumVirtualInputMode extends EnumItem with end
 declare extern type EnumVirtualInputMode_INTERNAL extends Enum with
 	None: EnumVirtualInputMode
@@ -7768,6 +7970,17 @@ declare extern type EnumWindSoundProfile_INTERNAL extends Enum with
 	function FromName(self, Name: string): EnumWindSoundProfile?
 	function FromValue(self, Value: number): EnumWindSoundProfile?
 end
+declare extern type EnumWindowFullscreenMethod extends EnumItem with end
+declare extern type EnumWindowFullscreenMethod_INTERNAL extends Enum with
+	InGameMenu: EnumWindowFullscreenMethod
+	KeyboardShortcut: EnumWindowFullscreenMethod
+	OsWindowControl: EnumWindowFullscreenMethod
+	Programmatic: EnumWindowFullscreenMethod
+	TitleBar: EnumWindowFullscreenMethod
+	function GetEnumItems(self): { EnumWindowFullscreenMethod }
+	function FromName(self, Name: string): EnumWindowFullscreenMethod?
+	function FromValue(self, Value: number): EnumWindowFullscreenMethod?
+end
 declare extern type EnumWindowState extends EnumItem with end
 declare extern type EnumWindowState_INTERNAL extends Enum with
 	Maximized: EnumWindowState
@@ -7837,6 +8050,7 @@ end
 type ENUM_LIST = {
 	AccessModifierType: EnumAccessModifierType_INTERNAL,
 	AccessoryType: EnumAccessoryType_INTERNAL,
+	AccountLinkAvailability: EnumAccountLinkAvailability_INTERNAL,
 	ActionOnAutoResumeSync: EnumActionOnAutoResumeSync_INTERNAL,
 	ActionOnStopSync: EnumActionOnStopSync_INTERNAL,
 	ActionType: EnumActionType_INTERNAL,
@@ -7953,6 +8167,7 @@ type ENUM_LIST = {
 	CameraMode: EnumCameraMode_INTERNAL,
 	CameraNavigationModel: EnumCameraNavigationModel_INTERNAL,
 	CameraPanMode: EnumCameraPanMode_INTERNAL,
+	CameraRotateCursorLock: EnumCameraRotateCursorLock_INTERNAL,
 	CameraSpeedAdjustBinding: EnumCameraSpeedAdjustBinding_INTERNAL,
 	CameraType: EnumCameraType_INTERNAL,
 	CanCollaborateError: EnumCanCollaborateError_INTERNAL,
@@ -7990,6 +8205,8 @@ type ENUM_LIST = {
 	ConfigSnapshotErrorState: EnumConfigSnapshotErrorState_INTERNAL,
 	ConnectionError: EnumConnectionError_INTERNAL,
 	ConnectionState: EnumConnectionState_INTERNAL,
+	ContentExportFormat: EnumContentExportFormat_INTERNAL,
+	ContentExportIssue: EnumContentExportIssue_INTERNAL,
 	ContentSourceType: EnumContentSourceType_INTERNAL,
 	ContextActionPriority: EnumContextActionPriority_INTERNAL,
 	ContextActionResult: EnumContextActionResult_INTERNAL,
@@ -8157,6 +8374,7 @@ type ENUM_LIST = {
 	KnownWindow: EnumKnownWindow_INTERNAL,
 	LeftRight: EnumLeftRight_INTERNAL,
 	LexemeType: EnumLexemeType_INTERNAL,
+	LightAttenuationMode: EnumLightAttenuationMode_INTERNAL,
 	LightingStyle: EnumLightingStyle_INTERNAL,
 	Limb: EnumLimb_INTERNAL,
 	LineJoinMode: EnumLineJoinMode_INTERNAL,
@@ -8179,6 +8397,8 @@ type ENUM_LIST = {
 	Material: EnumMaterial_INTERNAL,
 	MaterialPattern: EnumMaterialPattern_INTERNAL,
 	MembershipType: EnumMembershipType_INTERNAL,
+	MemoryPressure: EnumMemoryPressure_INTERNAL,
+	MergeConflictType: EnumMergeConflictType_INTERNAL,
 	MergeResolution: EnumMergeResolution_INTERNAL,
 	MergeStatus: EnumMergeStatus_INTERNAL,
 	MeshAttribute: EnumMeshAttribute_INTERNAL,
@@ -8199,6 +8419,10 @@ type ENUM_LIST = {
 	MoveState: EnumMoveState_INTERNAL,
 	MuteState: EnumMuteState_INTERNAL,
 	NameOcclusion: EnumNameOcclusion_INTERNAL,
+	NavigationGenerationScope: EnumNavigationGenerationScope_INTERNAL,
+	NavigationModifierMode: EnumNavigationModifierMode_INTERNAL,
+	NavigationPathFollowerStatus: EnumNavigationPathFollowerStatus_INTERNAL,
+	NavigationPathStatus: EnumNavigationPathStatus_INTERNAL,
 	NegateOperationHiddenHistory: EnumNegateOperationHiddenHistory_INTERNAL,
 	NetworkOwnership: EnumNetworkOwnership_INTERNAL,
 	NetworkStatus: EnumNetworkStatus_INTERNAL,
@@ -8247,6 +8471,7 @@ type ENUM_LIST = {
 	PlayerExitReason: EnumPlayerExitReason_INTERNAL,
 	PlayerPlatformActivationStatus: EnumPlayerPlatformActivationStatus_INTERNAL,
 	PlayerPlatformSpenderStatus: EnumPlayerPlatformSpenderStatus_INTERNAL,
+	PlayerPresence: EnumPlayerPresence_INTERNAL,
 	PluginConnectionTargetType: EnumPluginConnectionTargetType_INTERNAL,
 	PoseEasingDirection: EnumPoseEasingDirection_INTERNAL,
 	PoseEasingStyle: EnumPoseEasingStyle_INTERNAL,
@@ -8263,6 +8488,7 @@ type ENUM_LIST = {
 	ProductPurchaseChannel: EnumProductPurchaseChannel_INTERNAL,
 	ProductPurchaseDecision: EnumProductPurchaseDecision_INTERNAL,
 	ProjectionType: EnumProjectionType_INTERNAL,
+	PromptAccountLinkResult: EnumPromptAccountLinkResult_INTERNAL,
 	PromptCreateAssetResult: EnumPromptCreateAssetResult_INTERNAL,
 	PromptCreateAvatarResult: EnumPromptCreateAvatarResult_INTERNAL,
 	PromptCreateOutfitResult: EnumPromptCreateOutfitResult_INTERNAL,
@@ -8348,6 +8574,7 @@ type ENUM_LIST = {
 	SignalBehavior: EnumSignalBehavior_INTERNAL,
 	SimulationMode: EnumSimulationMode_INTERNAL,
 	SizeConstraint: EnumSizeConstraint_INTERNAL,
+	SlimEligibilityProblemType: EnumSlimEligibilityProblemType_INTERNAL,
 	SlimTintMode: EnumSlimTintMode_INTERNAL,
 	SlimTranscoderStatus: EnumSlimTranscoderStatus_INTERNAL,
 	SlimViewContext: EnumSlimViewContext_INTERNAL,
@@ -8366,6 +8593,7 @@ type ENUM_LIST = {
 	StreamingPauseMode: EnumStreamingPauseMode_INTERNAL,
 	StrokeSizingMode: EnumStrokeSizingMode_INTERNAL,
 	StudioAction: EnumStudioAction_INTERNAL,
+	StudioCameraMode: EnumStudioCameraMode_INTERNAL,
 	StudioCaptureBufferStatus: EnumStudioCaptureBufferStatus_INTERNAL,
 	StudioCaptureScreenshotFormat: EnumStudioCaptureScreenshotFormat_INTERNAL,
 	StudioCloseMode: EnumStudioCloseMode_INTERNAL,
@@ -8385,6 +8613,7 @@ type ENUM_LIST = {
 	SurfaceGuiSizingMode: EnumSurfaceGuiSizingMode_INTERNAL,
 	SurfaceType: EnumSurfaceType_INTERNAL,
 	SwipeDirection: EnumSwipeDirection_INTERNAL,
+	SyncConflictResolution: EnumSyncConflictResolution_INTERNAL,
 	SystemThemeValue: EnumSystemThemeValue_INTERNAL,
 	TableMajorAxis: EnumTableMajorAxis_INTERNAL,
 	TeamCreateErrorState: EnumTeamCreateErrorState_INTERNAL,
@@ -8402,6 +8631,7 @@ type ENUM_LIST = {
 	TestCaseStatus: EnumTestCaseStatus_INTERNAL,
 	TestRunStatus: EnumTestRunStatus_INTERNAL,
 	TextChannelDisplayMode: EnumTextChannelDisplayMode_INTERNAL,
+	TextChatCommandMatchMode: EnumTextChatCommandMatchMode_INTERNAL,
 	TextChatMessageStatus: EnumTextChatMessageStatus_INTERNAL,
 	TextDirection: EnumTextDirection_INTERNAL,
 	TextFilterContext: EnumTextFilterContext_INTERNAL,
@@ -8442,6 +8672,7 @@ type ENUM_LIST = {
 	UIDragSpeedAxisMapping: EnumUIDragSpeedAxisMapping_INTERNAL,
 	UIFlexAlignment: EnumUIFlexAlignment_INTERNAL,
 	UIFlexMode: EnumUIFlexMode_INTERNAL,
+	UIInteractionMode: EnumUIInteractionMode_INTERNAL,
 	UITheme: EnumUITheme_INTERNAL,
 	UiMessageType: EnumUiMessageType_INTERNAL,
 	UpdateState: EnumUpdateState_INTERNAL,
@@ -8476,6 +8707,7 @@ type ENUM_LIST = {
 	VideoSampleSize: EnumVideoSampleSize_INTERNAL,
 	ViewMode: EnumViewMode_INTERNAL,
 	VirtualCursorMode: EnumVirtualCursorMode_INTERNAL,
+	VirtualFileAccessMode: EnumVirtualFileAccessMode_INTERNAL,
 	VirtualInputMode: EnumVirtualInputMode_INTERNAL,
 	VoiceChatDistanceAttenuationType: EnumVoiceChatDistanceAttenuationType_INTERNAL,
 	VoiceChatState: EnumVoiceChatState_INTERNAL,
@@ -8492,6 +8724,7 @@ type ENUM_LIST = {
 	WhenUserFirstPlayed: EnumWhenUserFirstPlayed_INTERNAL,
 	WhisperChatPrivacyMode: EnumWhisperChatPrivacyMode_INTERNAL,
 	WindSoundProfile: EnumWindSoundProfile_INTERNAL,
+	WindowFullscreenMethod: EnumWindowFullscreenMethod_INTERNAL,
 	WindowState: EnumWindowState_INTERNAL,
 	WrapLayerAutoSkin: EnumWrapLayerAutoSkin_INTERNAL,
 	WrapLayerDebugMode: EnumWrapLayerDebugMode_INTERNAL,
@@ -8669,6 +8902,11 @@ declare extern type Font with
 	Family: string
 	Style: EnumFontStyle
 	Weight: EnumFontWeight
+end
+
+declare extern type InstanceHandle with
+	function Get(self): Instance?
+	function Wait(self, timeout: number?): Instance?
 end
 
 declare extern type NumberRange with
@@ -8922,7 +9160,7 @@ export type RBXScriptSignal<T... = ...any> = {
 }
 
 type HttpRequestOptions = {
-    Url: string,
+    Url: string | Secret,
     Method: "GET" | "HEAD" | "POST" | "PUT" | "DELETE" | "CONNECT" | "OPTIONS" | "TRACE" | "PATCH" | nil,
     Headers: { [string]: string | Secret }?,
     Body: string?,
@@ -9058,12 +9296,15 @@ type BanConfigType = {
     ExcludeAltAccounts: boolean?,
     ApplyToUniverse: boolean?,
     ApplyDeviceBlock: boolean?,
+    BanListIds: {string}?,
     UserIds: {number}
 }
 
 type UnbanConfigType = {
     UserIds: {number},
-    ApplyToUniverse: boolean
+    ApplyToUniverse: boolean,
+    PrivateReason: string?,
+    BanListIds: {string}?
 }
 
 type CaptureParams = {
@@ -9085,6 +9326,7 @@ export type ReflectionMemberFilter = {
   Security: SecurityCapabilities?, -- default: SecurityCapabilities.fromCurrent()
   ExcludeInherited: boolean?, -- default: false
   ExcludeDisplay: boolean?, -- default: false
+  ExcludeEphemeral: boolean?, -- default: false
 }
 
 export type ReflectionType = {
@@ -9127,6 +9369,8 @@ export type ReflectedProperty = {
 
 export type ReflectedMethod = {
   Name: string,
+  Context: string?,
+  ReleaseState: string?,
   Owner: string,
   Parameters: { ReflectionParameter },
   ReturnType: ReflectionType,
@@ -9583,9 +9827,80 @@ type FeatureMatchingColumns = buffer | { [string]: { number } | buffer }
 
 type FeatureMatchingMetadataColumns = { [string]: { any } | buffer }
 
+type NavigationWaypoint = {
+    Position: Vector3,
+    Label: string,
+    TraversalType: string,
+    NavigationLink: NavigationLink?
+}
+
 type AnimatedImageFrameEntry = {
     FrameName: string,
     Duration: number
+}
+
+type CompressImageOptions = {
+    Encoding: ("JPEG" | "WEBP" | "PNG")?, -- default "JPEG"; "WEBP" throws while WebP is not enabled on this device
+    Quality: number?, -- integer from 1 to 100; default 96; throws if set with "PNG", which is lossless, or with SizeLimit
+    MaxDimension: number?, -- integer of at least 1; caps the longer edge in display orientation; never upscales; default the original size; required with SizeLimit
+    SizeLimit: {
+        MaxBytes: number, -- integer of at least 1; largest encoded size accepted
+        QualitySteps: { number }?, -- 1 to 6 integers from 1 to 100, strictly descending; required for "JPEG" and "WEBP", throws for "PNG"; each step uses one full-size encode of the size search's encode limit
+        MinDimension: number?, -- integer from 1 to MaxDimension; smallest longer edge the size search tries; default 16
+    }?,
+}
+
+type CompressImageResult = {
+    Status: "Success" | "UnsupportedFormat" | "TooLarge" | "Unavailable" | "SizeLimitUnreachable",
+    Content: Content?, -- Success only; opaque runtime image content scoped to this DataModel
+    MimeType: string?, -- Success only; "image/jpeg", "image/webp" or "image/png"
+    SizeBytes: number?, -- Success only; size of the encoded image
+    Resolution: Vector2?, -- Success only; output pixels in display orientation
+    Quality: number?, -- SizeLimit with "JPEG" or "WEBP", Success only; the quality of the returned encode
+    EncodeAttempts: number?, -- SizeLimit only, on Success and SizeLimitUnreachable; encodes performed
+}
+
+type ContentExportParams = {
+    IncludeTextures: boolean?,
+    IncludeSkinning: boolean?,
+    IncludeFacialAnimations: boolean?
+}
+
+type ContentExportIssueInfo = {
+    SourceInstance: Instance,
+    Content: Content?,
+    Issue: EnumContentExportIssue
+}
+
+type ContentExportResult = {
+    Data: buffer?,
+    Resources: {[string]: buffer},
+    Issues: {ContentExportIssueInfo}
+}
+
+type FilePickerOptions = {
+    Source: "Files" | "Library" | "Camera" | "Microphone",
+    MediaTypes: { "Image" | "Video" | "Audio" }?, -- Library, Camera, and Microphone only; empty allows every type the source supports; Camera requires exactly one; Microphone allows only "Audio"
+    CameraFacing: ("Default" | "Front" | "Back")?, -- Camera only; a preference; default "Default"
+    MimeTypes: { string }?, -- Files only; wildcards like "image/*" allowed
+    Extensions: { string }?, -- Files only; lowercase, without the leading dot
+    MaxCount: number?, -- Files and Library only; default 1; 0 is unlimited
+    KeepExtraFiles: boolean?, -- Files and Library only; default false; true returns files past MaxCount instead of dropping them; pickers that limit the selection still stop at MaxCount
+}
+
+type PickFilesResult = {
+    Status: "Success" | "Cancelled" | "PermissionDenied" | "Unavailable" | "PlatformError",
+    Files: { PickedFile }, -- empty unless Success
+    Truncated: boolean, -- true if more than MaxCount were picked; Files only holds MaxCount of them; always false with KeepExtraFiles
+}
+
+type PickedFileLoadOptions = {
+    MaxSizeBytes: number?, -- files larger than this return Status "TooLarge" and are not kept on the device; default unlimited
+}
+
+type PickedFileLoadResult = {
+    Status: "Success" | "Unavailable" | "InsufficientStorage" | "PlatformError" | "Cancelled" | "TooLarge",
+    File: LoadedFile?, -- Success only
 }
 
 type PlayerDeviceTrustMeasures = {
@@ -9595,6 +9910,53 @@ type PlayerDeviceTrustMeasures = {
 }
 
 type PlayerDeviceTrustResult = { Action: EnumPlayerDeviceTrustDecision, Message: string?, ExcludeFromSessionAnalytics: boolean? }
+
+type VirtualFileWriteOptions = {
+    CreateIfMissing: boolean?
+}
+
+type VirtualFileCreateDirectoryOptions = {
+    Recursive: boolean?,
+    ExistOk: boolean?
+}
+
+type VirtualFileRemoveOptions = {
+    Recursive: boolean?
+}
+
+type VirtualFileMountOptions = {
+    Persist: boolean?
+}
+
+type VirtualFileAccessDirectoryOptions = {
+    AccessMode: EnumVirtualFileAccessMode?
+}
+
+type VirtualFileAccessFilesOptions = {
+    AccessMode: EnumVirtualFileAccessMode?,
+    Multiselect: boolean?,
+    Extensions: { [string]: { string } }?
+}
+
+type VirtualFileInfo = {
+    Name: string,
+    Size: number,
+    Modified: DateTime,
+    IsFile: boolean,
+    IsDirectory: boolean,
+    IsAccessRoot: boolean,
+    AccessMode: EnumVirtualFileAccessMode,
+    Permissions: { ReadOnly: boolean }
+}
+
+type VirtualFileAccessGrant = {
+    PluginId: string,
+    AssetId: string,
+    Path: string,
+    RealPath: string,
+    IsDirectory: boolean,
+    AccessMode: EnumVirtualFileAccessMode
+}
 
 
 type ReflectedClassOrNil = ReflectedClass?
@@ -9656,12 +10018,12 @@ end
 declare extern type EditableImage extends Object with
 	Size: Vector2
 	function Destroy(self): nil
-	function DrawCircle(self, center: Vector2, radius: number, color: Color3, transparency: number, combineType: EnumImageCombineType, antiAliasing: EnumAntiAliasing?, alphaBlendType: EnumImageAlphaType?): nil
-	function DrawImage(self, position: Vector2, image: EditableImage, combineType: EnumImageCombineType, alphaBlendType: EnumImageAlphaType?): nil
+	function DrawCircle(self, center: Vector2, radius: number, color: Color3, transparency: number?, combineType: EnumImageCombineType?, antiAliasing: EnumAntiAliasing?, alphaBlendType: EnumImageAlphaType?): nil
+	function DrawImage(self, position: Vector2, image: EditableImage, combineType: EnumImageCombineType?, alphaBlendType: EnumImageAlphaType?): nil
 	function DrawImageProjected(self, projectionSource: Object, projection: ProjectionParams, brushConfig: BrushConfig): nil
 	function DrawImageTransformed(self, position: Vector2, scale: Vector2, rotation: number, image: EditableImage, options: { [string]: any }?): nil
-	function DrawLine(self, p1: Vector2, p2: Vector2, color: Color3, transparency: number, combineType: EnumImageCombineType, antiAliasing: EnumAntiAliasing?, alphaBlendType: EnumImageAlphaType?): nil
-	function DrawRectangle(self, position: Vector2, size: Vector2, color: Color3, transparency: number, combineType: EnumImageCombineType, alphaBlendType: EnumImageAlphaType?): nil
+	function DrawLine(self, p1: Vector2, p2: Vector2, color: Color3, transparency: number?, combineType: EnumImageCombineType?, antiAliasing: EnumAntiAliasing?, alphaBlendType: EnumImageAlphaType?): nil
+	function DrawRectangle(self, position: Vector2, size: Vector2, color: Color3, transparency: number?, combineType: EnumImageCombineType?, alphaBlendType: EnumImageAlphaType?): nil
 	function DrawTriangle(self, p1: Vector2, p2: Vector2, p3: Vector2, color: Color3, transparency: number): nil
 	function ReadPixelsBuffer(self, position: Vector2, size: Vector2): buffer
 	function SampleImageProjected(self, projectionSource: Object, sourceTexture: EditableImage, projectionConfig: { [string]: any }, brushConfig: { [string]: any }): nil
@@ -9948,22 +10310,27 @@ declare extern type AdService extends Instance with
 	AdTeleportEnded: RBXScriptSignal<()>
 	AdTeleportInitiated: RBXScriptSignal<()>
 	OnImmersiveBrandedAdDisclosureButtonActivated: (data: { [string]: any }) -> nil
+	OnRewardedVideoAdResult: (player: Player, result: EnumShowAdResult, encryptedAdTrackingData: string, encryptionMetadata: string) -> nil
+	OnShowRewardedVideoAd: (player: Player, request: { [string]: any }) -> ...any
 	RewardedVideoAdEnded: RBXScriptSignal<()>
 	RewardedVideoAdStarted: RBXScriptSignal<()>
 	ShowDynamicEudsaDisclosure: RBXScriptSignal<(string, string)>
 	ShowReportAdPopup: RBXScriptSignal<{ [string]: any }>
 	adGuiRegisterUI: RBXScriptSignal<Instance>
+	function CompleteRewardedVideoGrant(self, userId: number, productId: number): nil
 	function CreateAdRewardFromDevProductId(self, devProductId: number): AdReward
 	function GetAdAvailabilityNowAsync(self, adFormat: EnumAdFormat): { [string]: any }
 	function GetAdAvailabilityNowForUniverseAsync(self, adFormat: EnumAdFormat, universeId: number, isUniversalAppDM: boolean): { [string]: any }
 	function GetAdTeleportInfo(self): ...any
 	function GetCampaignEligibilityAsync(self, campaignId: string, player: Player?): { [string]: any }
+	function GetInterstitialAdStatus(self): string
 	function GetReportAdInfo(self): { any }
 	function GetUniversalAppAdsEligibility(self): { [string]: any }
 	function HandleWhyThisAdClicked(self, advertiserName: string, payerName: string): nil
 	function HideEudsaDisclosure(self): nil
 	function IsAdLoaded(self, adFormat: EnumAdFormat): boolean
 	function OnDemandVideoCompleteFromUI(self, result: EnumShowAdResult, encryptedAdTrackingData: string, encryptionMetadata: string, rewardDetails: string): nil
+	function PlayRewardedVideoAdOnClient(self, player: Player, rewardDetails: { [string]: any }, placementId: number): nil
 	function RegisterAdOpportunityAsync(self, instance: Instance, placementId: number?): nil
 	function RegisterDisclosureButton(self, disclosureButton: GuiButton, adIntegrationPlacementId: string): nil
 	function RegisterImpressionSource(self, instance: Instance, adIntegrationPlacementId: string): nil
@@ -10004,16 +10371,16 @@ declare extern type AnalyticsService extends Instance with
 end
 
 declare extern type AnimatedImageService extends Instance with
-	function AddAnimatedImageClipAsync(self, content: Content, clipName: string, frames: { any }): nil
-	function GetAnimatedImageClipFramesAsync(self, content: Content, clipName: string): { any }
-	function GetAnimatedImageClipsAsync(self, content: Content): { any }
-	function GetAnimatedImageClipsChangedSignal(self, content: Content): RBXScriptSignal
-	function GetAnimatedImageFrameIndexAtTimeAsync(self, content: Content, clipName: string, timePosition: number): number
 end
 
 declare extern type Animation extends Instance with
 	AnimationContent: Content
 	AnimationId: ContentId
+end
+
+declare extern type AnimationBinding extends Instance with
+	SlotName: string
+	Target: Instance
 end
 
 declare extern type AnimationClip extends Instance with
@@ -10043,6 +10410,11 @@ declare extern type AnimationClipProvider extends Instance with
 		function GetAnimationClipById(self, assetId: number, useCache: boolean): AnimationClip
 	@[deprecated {use = "AnimationClipProvider:GetAnimationsAsync"}]
 		function GetAnimations(self, userId: (User | number)): Instance
+	function AddAnimatedImageClipAsync(self, content: Content, clipName: string, frames: { any }): nil
+	function GetAnimatedImageClipFramesAsync(self, content: Content, clipName: string): { any }
+	function GetAnimatedImageClipsAsync(self, content: Content): { any }
+	function GetAnimatedImageClipsChangedSignal(self, content: Content): RBXScriptSignal
+	function GetAnimatedImageFrameIndexAtTimeAsync(self, content: Content, clipName: string, timePosition: number): number
 	function GetAnimationClipAsync(self, assetId: ContentId): AnimationClip
 	function GetAnimationNodeDefinition(self, type: EnumAnimationNodeType): { [string]: any }
 	function GetAnimationNodeTypes(self): { any }
@@ -10092,6 +10464,7 @@ declare extern type AnimationPlayer extends Instance with
 	CurrentFrame: number
 	Enabled: boolean
 	Ended: RBXScriptSignal<()>
+	IsActive: boolean
 	IsPlaying: boolean
 	Loop: boolean
 	Speed: number
@@ -10114,6 +10487,7 @@ declare extern type AnimationRigData extends Instance with
 	function GetPostTransforms(self): { any }
 	function GetPreTransforms(self): { any }
 	function GetTransforms(self): { any }
+	function Inspect(self): { any }
 	function IsValidR15(self): boolean
 	function IsValidR15Plus(self): boolean
 	function LoadFromModel(self, model: Instance): boolean
@@ -10153,6 +10527,7 @@ declare extern type AnimationTrack extends Instance with
 	function AdjustSpeed(self, speed: number?): nil
 	function AdjustWeight(self, weight: number?, fadeTime: number?): nil
 	function GetDebugData(self): { [string]: any }
+	function GetInternalDebugData(self): { [string]: any }
 	function GetMarkerReachedSignal(self, name: string): RBXScriptSignal
 	function GetParameter(self, key: string): any
 	function GetParameterDefaults(self): { [string]: any }
@@ -10318,7 +10693,7 @@ declare extern type AssetImportService extends Instance with
 	function StartSingleFileWatch(self, filePath: string): nil
 	function StopSingleFileWatch(self, filePath: string): nil
 	function UploadVersionedAssetFromContentAsync(self, content: string, createAssetRequest: { [string]: any }, assetId: number?): ...any
-	function UploadVersionedAssetFromPathAsync(self, filepath: string, createAssetRequest: { [string]: any }, assetId: number?): ...any
+	function UploadVersionedAssetFromPathAsync(self, filepath: string, createAssetRequest: { [string]: any }, assetId: number?, progressCallback: ((...any) -> ...any)?): ...any
 end
 
 declare extern type AssetManagerService extends Instance with
@@ -10357,6 +10732,7 @@ declare extern type AssetPatchSettings extends Instance with
 end
 
 declare extern type AssetQualityService extends Instance with
+	function CloneAndFixUpForUpload(self, root: Instance): Instance
 	function FetchAssetQualitySummaryFromGltfAsync(self, gltfData: string, desiredQualityChecks: { any }): { [string]: any }
 	function FetchAssetQualitySummaryFromJobIdAsync(self, jobId: string, desiredQualityChecks: { any }): { [string]: any }
 	function FetchAssetQualitySummaryFromJobIdV2Async(self, jobId: string, desiredQualityChecks: { any }): { [string]: any }
@@ -10365,6 +10741,8 @@ declare extern type AssetQualityService extends Instance with
 	function FetchAssetQualityValidationRawFromModelsAsync(self, models: { any }, assetTypeIds: { any }, settings: { [string]: any }): { [string]: any }
 	function FetchAssetQualityVisualizationDataFromUrlAsync(self, visualizationUrl: string): { [string]: any }
 	function GenerateAssetQualityGltfFromInstanceAsync(self, uploadModel: Model): string
+	function GetBundleUploadParts(self, root: Instance, bundleTypeId: number): { any }
+	function ValidateForUploadAsync(self, instances: { any }, assetTypeIds: { any }, bundleTypeId: number, consumerName: string): { [string]: any }
 end
 
 declare extern type AssetService extends Instance with
@@ -10394,6 +10772,7 @@ declare extern type AssetService extends Instance with
 	function CreateMeshPartAsync(self, meshContent: Content, options: { [string]: any }?): MeshPart
 	function CreatePlaceAsync(self, placeName: string, templatePlaceID: number, description: string?): number
 	function CreatePlaceInPlayerInventoryAsync(self, player: Player, placeName: string, templatePlaceID: number, description: string?): number
+	function CreatePlatformContentAsync(self, object: Object, assetType: EnumAssetType, options: { [string]: any }?): Content
 	function CreateSurfaceAppearanceAsync(self, content: { [string]: any }): SurfaceAppearance
 	function CreateTextContentAsync(self, text: string): Content
 	function CreateTextureAsync(self, content: { [string]: any }): Texture
@@ -10402,12 +10781,14 @@ declare extern type AssetService extends Instance with
 	function GetAssetIdsForPackageAsync(self, packageAssetId: number): { any }
 	function GetAudioMetadataAsync(self, idList: { any }): { any }
 	function GetBundleDetailsAsync(self, bundleId: number): { [string]: any }
+	function GetComposedDecalLayers(self, decal: Decal): { any }
 	function GetGamePlacesAsync(self): Instance
 	function GetLatestVersionUriAsync(self, asset: Content): Content
 	function GetOpaqueContentMetadataMap(self, opaqueContent: Content): { [string]: any }
 	function LoadAssetAsync(self, assetId: number): Instance
 	function PromptCreatePlatformContentAsync(self, player: Player, object: Object, assetType: EnumAssetType): ...any
 	function PromptImportAnimationClipFromVideoAsync(self, player: Player, progressCallback: ((...any) -> ...any)): ...any
+	function ReadImageContentAsync(self, content: Content): buffer
 	function ReadTextContentAsync(self, content: Content): string
 	function SavePlaceAsync(self, requestParameters: { [string]: any }?): nil
 	function SearchAudioAsync(self, searchParameters: AudioSearchParams): AudioPages
@@ -10420,6 +10801,7 @@ declare extern type Atmosphere extends Instance with
 	Glare: number
 	Haze: number
 	Offset: number
+	StartDistance: number
 end
 
 declare extern type Attachment extends Instance with
@@ -10723,6 +11105,7 @@ end
 
 declare extern type AudioRecorder extends Instance with
 	IsRecording: boolean
+	Layout: EnumAudioChannelLayout
 	TimeLength: number
 	WiringChanged: RBXScriptSignal<(boolean, string, Wire, Instance)>
 	function CanRecordAsync(self): boolean
@@ -10778,6 +11161,7 @@ declare extern type AudioSpeechToText extends Instance with
 	Locale: string
 	Streaming: boolean
 	Text: string
+	TranscriptionFinished: RBXScriptSignal<(string, string, number)>
 	UsageType: string
 	VoiceDetected: boolean
 	VoiceDetectedOverride: boolean
@@ -10909,6 +11293,11 @@ declare extern type AuroraService extends Instance with
 	function UpdateProperties(self, target: Instance): nil
 end
 
+declare extern type AuthService extends Instance with
+	function CanPromptAccountLinkAsync(self): EnumAccountLinkAvailability
+	function PromptAccountLinkAsync(self, authorizeUrl: string): EnumPromptAccountLinkResult
+end
+
 declare extern type AvatarAbilityRules extends Instance with
 	CharacterControllerMode: EnumAvatarSettingsCharacterControllerMode
 	EnableClimbing: boolean
@@ -10923,6 +11312,7 @@ declare extern type AvatarAbilityRules extends Instance with
 	EnableSprinting: boolean
 	EnableSwimming: boolean
 	EnableTurning: boolean
+	HighFidelityMotionEnabled: boolean
 end
 
 declare extern type AvatarAccessoryRules extends Instance with
@@ -10946,16 +11336,23 @@ end
 
 declare extern type AvatarAnimationRules extends Instance with
 	AnimationPacksMode: EnumAvatarSettingsAnimationPacksMode
+	CheerEmoteOverride: number
 	ClimbAnimationOverride: number
+	Dance2EmoteOverride: number
+	Dance3EmoteOverride: number
+	DanceEmoteOverride: number
 	FallAnimationOverride: number
 	IdleAltAnimationOverride: number
 	IdleAnimationOverride: number
 	JumpAnimationOverride: number
+	LaughEmoteOverride: number
 	MoodAnimationOverride: number
+	PointEmoteOverride: number
 	RunAnimationOverride: number
 	SwimAnimationOverride: number
 	SwimIdleAnimationOverride: number
 	WalkAnimationOverride: number
+	WaveEmoteOverride: number
 end
 
 declare extern type AvatarBodyRules extends Instance with
@@ -10979,6 +11376,7 @@ end
 declare extern type AvatarChatService extends Instance with
 	ClientFeatures: number
 	ClientFeaturesInitialized: boolean
+	PlayerClientFeaturesResolved: RBXScriptSignal<(Player, number)>
 	ServerFeatures: number
 	function DebugCounterGet(self, label: string, playerId: number): number
 	function EnableVoice(self): boolean
@@ -11028,6 +11426,7 @@ declare extern type AvatarCreationService extends Instance with
 	UgcValidationSuccess: RBXScriptSignal<(string, string, number)>
 	function AutoSetupAvatarAsync(self, player: Player, model: Model, progressCallback: (progressInfo: { Progress: number }) -> ()?): string
 	function AutoSetupAvatarNewAsync(self, player: Player, autoSetupParams: AutoSetupParams, progressCallback: (progressInfo: { Progress: number }) -> ()?): string
+	function ClearMockSelfieInput(self): nil
 	function CreateCageMeshPartsWithScaleForExportAsync(self, model: Model): Folder
 	function DeserializeAvatarModel(self, serializedModel: string): Instance
 	function GenerateAvatar2DPreviewAsync(self, avatarGeneration2dPreviewParams: { [string]: any }, progressCallback: ((...any) -> ...any)?): string
@@ -11044,9 +11443,10 @@ declare extern type AvatarCreationService extends Instance with
 	function PromptCreateMakeupAsync(self, player: Player, makeupAssetEntries: { any }, thumbnailHeadColor: Color3?): ...any
 	function PromptSelectAvatarGenerationImageAsync(self, player: Player): string
 	function RequestAvatarGenerationSessionAsync(self, player: Player, callback: ((...any) -> ...any)): ...any
-	function ValidateUGCAccessoryAsync(self, player: Player, accessory: Instance, accessoryType: EnumAccessoryType): ...any
-	function ValidateUGCBodyPartAsync(self, player: Player, instance: Instance, bodyPart: EnumBodyPart): ...any
-	function ValidateUGCFullBodyAsync(self, player: Player, humanoidDescription: HumanoidDescription): ...any
+	function SetMockSelfieInput(self, mockImage: EditableImage): nil
+	function ValidateUGCAccessoryAsync(self, player: Player?, accessory: Instance?, accessoryType: EnumAccessoryType?): ...any
+	function ValidateUGCBodyPartAsync(self, player: Player?, instance: Instance?, bodyPart: EnumBodyPart?): ...any
+	function ValidateUGCFullBodyAsync(self, player: Player?, humanoidDescription: HumanoidDescription?): ...any
 end
 
 declare extern type AvatarEditorService extends Instance with
@@ -11165,6 +11565,7 @@ declare extern type AvatarSettings extends Instance with
 	RulesSchemaVersion: number
 	function Discard(self): nil
 	function Publish(self): nil
+	function PublishAsync(self): nil
 end
 
 declare extern type BackendReplicatedStorage extends Instance with
@@ -11182,6 +11583,8 @@ end
 declare extern type BadgeService extends Instance with
 	@[deprecated {use = "BadgeService:AwardBadgeAsync"}]
 		function AwardBadge(self, userId: (User | number), badgeId: number): boolean
+	@[deprecated {use = "BadgeService:GetUserBadgesAsync"}]
+		function CheckUserBadgesAsync(self, userId: (User | number), badgeIds: { any }): { any }
 	@deprecated
 		function IsDisabled(self, badgeId: number): boolean
 	@deprecated
@@ -11191,7 +11594,6 @@ declare extern type BadgeService extends Instance with
 	BadgeAwarded: RBXScriptSignal<(string, number, number)>
 	OnBadgeAwarded: RBXScriptSignal<(number, number, number)>
 	function AwardBadgeAsync(self, userId: (User | number), badgeId: number): boolean
-	function CheckUserBadgesAsync(self, userId: (User | number), badgeIds: { any }): { any }
 	function GetBadgeInfoAsync(self, badgeId: number): { [string]: any }
 	function GetUserBadgesAsync(self, userId: (User | number), badgeIds: { any }): { any }
 	function UserHasBadgeAsync(self, userId: (User | number), badgeId: number): boolean
@@ -11334,11 +11736,13 @@ end
 
 declare extern type StarterGui extends BasePlayerGui with
 	CoreGuiChangedSignal: RBXScriptSignal<(EnumCoreGuiType, boolean)>
+	InteractionMode: EnumUIInteractionMode
 	ProcessUserInput: boolean
 	ScreenOrientation: EnumScreenOrientation
 	ShowDevelopmentGui: boolean
 	StudioDefaultStyleSheet: StyleSheet
 	StudioInsertWidgetLayerCollectorAutoLinkStyleSheet: StyleSheet
+	VirtualCursorMode: EnumVirtualCursorMode
 	function GetCore(self, parameterName: string): any
 	function GetCoreGuiEnabled(self, coreGuiType: EnumCoreGuiType): boolean
 	function RegisterGetCore(self, parameterName: string, getFunction: ((...any) -> ...any)): nil
@@ -11395,15 +11799,19 @@ declare extern type WrapLayer extends BaseWrap with
 	BindOffset: CFrame
 	Enabled: boolean
 	MaxSize: Vector3
+	NonUniformScaleContent: Content
 	Offset: Vector3
 	Order: number
 	ReferenceMeshContent: Content
 	ReferenceMeshId: ContentId
 	ReferenceOrigin: CFrame
 	ReferenceOriginWorld: CFrame
-	RotateScaleDeformationMap: Content
-	ScaleOnlyDeformationMap: Content
+	RotateUniformScaleContent: Content
 	TargetShaping: number
+	UniformScaleContent: Content
+	function BeginReferenceFaceBindingPreview(self): number
+	function CancelReferenceFaceBindingPreview(self, previewToken: number): boolean
+	function PreviewReferenceFaceBindingBatch(self, previewToken: number, operations: { any }): boolean
 end
 
 declare extern type WrapTarget extends BaseWrap with
@@ -11522,13 +11930,19 @@ declare extern type BranchService extends Instance with
 	MergeStateCleared: RBXScriptSignal<ScopedInstanceIdentity>
 	MergeStatusChanged: RBXScriptSignal<EnumMergeStatus>
 	function ArchiveBranchAsync(self, branchPlaceId: number): nil
+	function CancelMerge(self): nil
 	function CompleteMerge(self): nil
-	function CreateBranchAsync(self, sourcePlaceId: number, sourceVersionNumber: number, name: string): { [string]: any }
+	function ComputeDiffAsync(self, ancestorUrl: string, sourceUrl: string, uploadUrl: string): { [string]: any }
+	function CreateBranchAsync(self, sourcePlaceId: number, sourceVersionNumber: number?, name: string): { [string]: any }
+	function FindInstanceByIdentity(self, identity: ScopedInstanceIdentity): Instance
 	function GetBranchesAsync(self, placeId: number, archived: boolean): { [string]: any }
 	function GetDiffAsync(self, placeId: number, baseVersion: number, targetVersion: number): DataModelDiff
 	function GetInstanceConflicts(self): { any }
 	function GetMergeChanges(self): DataModelDiff
+	function GetMergeDetailsAsync(self, identities: { any }, maxValueBytes: number?): { any }
 	function GetMergeResolution(self, identity: ScopedInstanceIdentity, propName: string?): EnumMergeResolution
+	function GetMergeSideCopyAsync(self, identity: ScopedInstanceIdentity, side: EnumMergeResolution): Instance
+	function GetMergeSideEffectChanges(self): DataModelDiff
 	function GetMergeStatus(self): EnumMergeStatus
 	function RestoreBranchAsync(self, branchPlaceId: number): nil
 	function SetMergeResolution(self, identity: ScopedInstanceIdentity, propName: string?, resolution: EnumMergeResolution): nil
@@ -11618,11 +12032,14 @@ declare extern type CaptureService extends Instance with
 	UserVideoCaptureFailed: RBXScriptSignal<EnumVideoCaptureResult>
 	UserVideoCaptureStartFailed: RBXScriptSignal<EnumVideoCaptureStartedResult>
 	VideoCaptureInProgress: RBXScriptSignal<(boolean, string)>
+	function ApplySnapshotEnvironment(self, snapshot: SceneSnapshot): Instance
+	function AttachSnapshotAsync(self, capture: Capture, snapshot: SceneSnapshot, extraRoots: { Instance }): boolean
 	function CanCaptureVideo(self): boolean
 	function CaptureScreenshot(self, onCaptureReady: ((...any) -> ...any)): nil
 	function CheckMomentTextStatusAsync(self, token: string): ...any
 	function CheckUploadCaptureStatusAsync(self, token: string): ...any
 	function CheckUploadCaptureStatusForSupportTicketAsync(self, operationId: string): ...any
+	function CloneForSnapshot(self, instances: { Instance }, includeNonArchivable: boolean?, includeEnvironment: boolean?, terrainRegion: Region3?): SceneSnapshot
 	function CreatePostAsync(self, pathArr: { any }, caption: string): { [string]: any }
 	function DeleteCapture(self, capturePath: string): nil
 	function DeleteCapturesAsync(self, pathArr: { any }): number
@@ -11635,9 +12052,12 @@ declare extern type CaptureService extends Instance with
 	function GetCaptureUploadDataAsync(self, capturePath: string): { [string]: any }
 	function GetDeviceInfo(self): { [string]: any }
 	function GetScreenshotCaptureObject(self, capturePath: string): Capture
+	function GetTerrainRegionExtents(self, region: TerrainRegion): { [string]: any }
+	function HasSnapshot(self, capture: Capture): boolean
 	function InternalCheckPlayabilityAsync(self, universeId: number): boolean
 	function InternalGetStartPlaceIdAsync(self, universeId: number): number
 	function IsCapturingVideo(self): boolean
+	function LoadSnapshotAsync(self, capture: Capture): { [string]: any }
 	function OnCaptureBegan(self): nil
 	function OnCaptureEnded(self): nil
 	function OnCaptureObjectShared(self, capture: Capture): nil
@@ -11653,10 +12073,12 @@ declare extern type CaptureService extends Instance with
 	function PromptShareCapture(self, captureContent: Content, launchData: string, onAcceptedCallback: ((...any) -> ...any), onDeniedCallback: ((...any) -> ...any)): nil
 	function ReadCapturesFromGalleryAsync(self, captureTypeFilters: { any }?, readFromAllEligibleExperiences: boolean?): ...any
 	function RetrieveCaptures(self): { any }
+	function RevertSnapshotEnvironment(self, handle: Instance): nil
 	function SaveCaptureObjectToExternalStorage(self, capture: Capture): nil
 	function SaveCaptureToExternalStorage(self, capturePath: string): nil
 	function SaveCapturesToExternalStorageAsync(self, pathArr: { any }): number
 	function SaveScreenshotCapture(self, additionalInfo: string?): nil
+	function SaveScreenshotCaptureWithId(self, additionalInfo: string?): number
 	function SaveVideoCaptureToExternalStorage(self, videoCapture: VideoCapture): nil
 	function StartUploadCaptureAsync(self, capture: Capture): ...any
 	function StartUploadCaptureForSupportTicketAsync(self, capture: Capture): ...any
@@ -11849,6 +12271,7 @@ declare extern type CloudClientService extends Instance with
 	function MakeOfferReservationAsync(self, placeId: number, offerType: string): string
 	function MakeReservationAsync(self, placeId: number, pool: string?): string
 	function ReleaseReservation(self, reservationToken: string): nil
+	function ReportOfferDecision(self, reservationToken: string, decision: string): nil
 end
 
 declare extern type CloudExecutionService extends Instance with
@@ -11928,6 +12351,25 @@ declare extern type CompositeValueCurve extends Instance with
 	CurveType: EnumCompositeValueCurveType
 	function GetComponentCurves(self): { Instance }
 	function GetValueAtTime(self, time: number): any
+end
+
+declare extern type ComputeFunctionEditingService extends Instance with
+end
+
+declare extern type ComputeFunctionService extends Instance with
+	ComputeFunctionAdded: RBXScriptSignal<string>
+	ComputeFunctionChanged: RBXScriptSignal<string>
+	ComputeFunctionRemoved: RBXScriptSignal<string>
+	FileMoved: RBXScriptSignal<(string, string, string)>
+	FileRemoved: RBXScriptSignal<(string, string)>
+	function CreateComputeFunctionAsync(self, name: string): string
+	function Exists(self, computeFunctionId: string, path: string): boolean
+	function GetComputeFunctions(self): { any }
+	function GetPaths(self, computeFunctionId: string): { any }
+	function MoveAsync(self, computeFunctionId: string, fromPath: string, toPath: string): nil
+	function RemoveComputeFunctionAsync(self, computeFunctionId: string): nil
+	function RemovePathAsync(self, computeFunctionId: string, path: string): nil
+	function RenameComputeFunctionAsync(self, computeFunctionId: string, name: string): nil
 end
 
 declare extern type ConfigService extends Instance with
@@ -12368,6 +12810,14 @@ declare extern type CreatorStoreService extends Instance with
 	function PerformCreatorStorePurchase(self, productTargetId: number, assetType: string): { [string]: any }
 end
 
+declare extern type CrossDMCommandService extends Instance with
+	PlaceSessionClosed: RBXScriptSignal<{ [string]: any }>
+	PlaceSessionOpened: RBXScriptSignal<{ [string]: any }>
+	function GetActivePlaceSession(self): any
+	function InstallAsync(self, target: any, commandModule: Instance): ...any
+	function Uninstall(self, handle: any): nil
+end
+
 declare extern type CrossDMScriptChangeListener extends Instance with
 	GuidLineContentsChanged: RBXScriptSignal<(string, number, string)>
 	GuidNameChanged: RBXScriptSignal<(string, string)>
@@ -12395,6 +12845,9 @@ declare extern type CustomLog extends Instance with
 	function GetLogPath(self): string
 	function Open(self): nil
 	function WriteAppend(self, append: string): nil
+end
+
+declare extern type DataModelChangeLogService extends Instance with
 end
 
 declare extern type DataModelMesh extends Instance with
@@ -12620,6 +13073,7 @@ declare extern type DeferredAssetManagerService extends Instance with
 	PregameLoadingScreenOnly: boolean
 	function CancelPrefetch(self): nil
 	function GetPrefetchDownloadStatus(self): EnumPrefetchDownloadStatus
+	function SetSwitchToGameHeld(self, held: boolean): nil
 end
 
 declare extern type DesignFoundationsService extends Instance with
@@ -12829,6 +13283,8 @@ declare extern type ExperienceService extends Instance with
 	QueuePositionChanged: RBXScriptSignal<number>
 	function ConsumePendingExperienceLeaveWithReason(self): { [string]: any }
 	function ExecuteCrossExperienceCall(self, callId: string, params: { [string]: any }, successCallback: ((...any) -> ...any), errorCallback: ((...any) -> ...any)): nil
+	function GetConnectedServerInfo(self): { [string]: any }
+	function GetConnectedServerProbeSnapshot(self): { any }
 	function GetFollowUserId(self): number
 	function GetPendingJoinAttempt(self): { [string]: any }
 	function GetPlaceJoinState(self): string
@@ -12840,11 +13296,13 @@ declare extern type ExperienceService extends Instance with
 	function LeaveExperienceWithReason(self, reason: string): nil
 	function RegisterForExperienceJoin(self, callback: ((...any) -> ...any)): RBXScriptConnection
 	function RegisterForExperienceLeave(self, callback: ((...any) -> ...any)): RBXScriptConnection
+	function SetConnectedServerProbingActive(self, active: boolean): boolean
 	function StartCrossExperience(self, type: string, params: { [string]: any }): nil
 	function StopCrossExperience(self, type: string, params: { [string]: any }): nil
 end
 
 declare extern type ExperienceStateCaptureService extends Instance with
+	AnimatedImageLabelSelectionEnabled: boolean
 	HiddenSelectionEnabled: boolean
 	IsInBackground: boolean
 	IsInCaptureMode: boolean
@@ -12857,12 +13315,14 @@ end
 
 declare extern type ExperienceStateRecordingService extends Instance with
 	PlaybackStatusUpdated: RBXScriptSignal<(number, number)>
+	ScreenContextReplaying: RBXScriptSignal<(Rect, Vector2, Vector2, Vector2, Vector2, Rect, number)>
 	function ExitPlayback(self): nil
 	function GetCurrentPlaybackRestartFrames(self): { any }
 	function GetPlaybackCurrentFrame(self): number
 	function GetPlaybackMode(self): EnumExperienceStateRecordingPlaybackMode
 	function LoadPlaybackAsync(self, uri: string, placeFileUri: string?, mode: EnumExperienceStateRecordingLoadMode, sourceType: EnumExperienceStateRecordingLoadSourceType): { [string]: any }
 	function SetPlaybackFrame(self, frame: number): nil
+	function SetPlaybackFramesPerStep(self, framesPerStep: number): nil
 	function SetPlaybackMode(self, mode: EnumExperienceStateRecordingPlaybackMode): nil
 	function SetPlaybackPercentage(self, percentage: number): nil
 end
@@ -12973,7 +13433,16 @@ declare extern type FaceControls extends Instance with
 	TongueOut: number
 	TongueUp: number
 	UpperLipSuck: number
+	function GetStaticFacialPose(self): FaceControls
 	function HasOverrideFACSData(self): boolean
+	function SetStaticFacialPose(self, pose: Instance): nil
+end
+
+declare extern type CustomFaceControls extends FaceControls with
+	CustomControlNames: string
+	function GetControl(self, name: string): number
+	function GetControlNames(self): { any }
+	function SetControl(self, name: string, value: number): nil
 end
 
 declare extern type FaceInstance extends Instance with
@@ -13088,6 +13557,11 @@ declare extern type FileManagerService extends Instance with
 	function RevealFileInFolder(self, folder: EnumEngineFolder, fileName: string): nil
 end
 
+declare extern type FilePickerService extends Instance with
+	function IsSupported(self, options: { [string]: any }): boolean
+	function PickFilesAsync(self, options: { [string]: any }): { [string]: any }
+end
+
 declare extern type FileSyncReplicationService extends Instance with
 end
 
@@ -13161,7 +13635,7 @@ end
 
 declare extern type FriendsCallingInstance extends Instance with
 	CallId: string
-	ConversationId: number
+	ConversationId: string
 	EndReason: EnumFriendsCallingEndReason
 	InitiatorUserId: number
 	IsDeafened: boolean
@@ -13232,13 +13706,20 @@ declare extern type GenerationService extends Instance with
 	function GenerateAnimationAsync(self, inputs: { [string]: any }, options: { [string]: any }?, progressCallback: ((...any) -> ...any)?): ...any
 	function GenerateMeshAsync(self, inputs: { [string]: any }, player: Player, options: { [string]: any }, intermediateResultCallback: ((...any) -> ...any)?): ...any
 	function GenerateModelAsync(self, inputs: { [string]: any }, schema: { [string]: any }, options: { [string]: any }?): ...any
+	function GetGenerationBalanceAsync(self): string
+	function GetGenerationDetailsAsync(self, modelIds: { any }, input: { [string]: any }): string
+	function GetGenerationModelSchemaAsync(self, modelId: string): string
+	function GetModelGenerationStatus(self, jobIdOrKey: string): { [string]: any }
 	function GetVideoGenSessionAsync(self): ...any
 	function GetVideoGenTriggersAsync(self, sessionId: string, lookbackSeconds: number): { [string]: any }
 	function InternalGenerateMeshAsync(self, inputs: { [string]: any }, userId: number, options: { [string]: any }, intermediateResultCallback: ((...any) -> ...any)?): ...any
+	function ListGenerationModelsAsync(self, query: { [string]: any }): string
 	function LoadGeneratedMeshAsync(self, generationId: string): MeshPart
 	function LoadModelFromGlbAsync(self, glbPath: string): Model
 	function LoadModelFromUrlAsync(self, url: string): Model
+	function LoadModelGenerationResultAsync(self, jobIdOrKey: string): Instance
 	function SegmentMeshAsync(self, meshPart: MeshPart, schema: { [string]: any }, options: { [string]: any }?): ...any
+	function StartModelGenerationAsync(self, request: { [string]: any }): string
 	function StartVideoGenSessionAsync(self, sessionId: string, prompt: string, imageData: string, imageS3Reference: string, triggers: { [string]: any }): boolean
 	function UpdateVideoGenSessionPromptAsync(self, sessionId: string, prompt: string, imageData: string, imageS3Reference: string, mode: string): boolean
 	function UpdateVideoGenSessionTriggersAsync(self, sessionId: string, triggers: { [string]: any }): boolean
@@ -13638,6 +14119,7 @@ end
 declare extern type TextChannelWindow extends GuiObject with
 	FontFace: Font
 	IsRendering: boolean
+	ShowAvatars: boolean
 	Target: TextChannel
 	UseDefaultFont: boolean
 end
@@ -13660,6 +14142,7 @@ declare extern type VideoFrame extends GuiObject with
 	DidLoop: RBXScriptSignal<string>
 	Ended: RBXScriptSignal<string>
 	InternalVideoUsage: EnumInternalVideoUsage
+	InternalVideoUsageLabel: string
 	IsLoaded: boolean
 	Loaded: RBXScriptSignal<string>
 	Looped: boolean
@@ -14169,7 +14652,6 @@ end
 declare extern type HttpRbxApiService extends Instance with
 	function GetAsync(self, apiUrlPath: string, priority: EnumThrottlingPriority?, httpRequestType: EnumHttpRequestType?): string
 	function GetAsyncFullUrl(self, apiUrl: string, priority: EnumThrottlingPriority?, httpRequestType: EnumHttpRequestType?): string
-	function GetDocumentationUrl(self, partialUrl: string): string
 	function PostAsync(self, apiUrlPath: string, data: string, priority: EnumThrottlingPriority?, content_type: EnumHttpContentType?, httpRequestType: EnumHttpRequestType?): string
 	function PostAsyncFullUrl(self, apiUrl: string, data: string, priority: EnumThrottlingPriority?, content_type: EnumHttpContentType?, httpRequestType: EnumHttpRequestType?): string
 	function RequestAsync(self, requestOptions: { [string]: any }, priority: EnumThrottlingPriority?, content_type: EnumHttpContentType?, httpRequestType: EnumHttpRequestType?): string
@@ -14283,6 +14765,7 @@ declare extern type Humanoid extends Instance with
 	TargetPoint: Vector3
 	Touched: RBXScriptSignal<(BasePart, BasePart)>
 	UseJumpPower: boolean
+	UsesAvatarCollider: boolean
 	WalkSpeed: number
 	WalkToPart: BasePart?
 	WalkToPoint: Vector3
@@ -14300,6 +14783,7 @@ declare extern type Humanoid extends Instance with
 	function GetAccessoryHandleScale(self, instance: Instance, partType: EnumBodyPartR15): Vector3
 	function GetAppliedDescription(self): HumanoidDescription
 	function GetBodyPartR15(self, part: BasePart): EnumBodyPartR15
+	function GetCanCollideOnDeath(self, part: BasePart, fallback: boolean): boolean
 	function GetLimb(self, part: BasePart): EnumLimb
 	function GetMoveVelocity(self): Vector3
 	function GetRelativeVelocityAtFloor(self): Vector3
@@ -14307,6 +14791,7 @@ declare extern type Humanoid extends Instance with
 	function GetStateEnabled(self, state: EnumHumanoidStateType): boolean
 	function Move(self, moveDirection: Vector3, relativeToCamera: boolean?): nil
 	function MoveTo(self, location: Vector3, part: BasePart?): nil
+	function PlayAvatarEffectAsync(self, assetId: number): { Instance }
 	function PlayEmoteAndGetAnimTrackById(self, emoteId: number): ...any
 	function PlayEmoteAsync(self, emoteName: string): boolean
 	function RemoveAccessories(self): nil
@@ -14641,6 +15126,7 @@ declare extern type InputBinding extends Instance with
 	Vector2Scale: Vector2
 	Vector3Scale: Vector3
 	function Fire(self, state: any): nil
+	function Recalibrate(self): nil
 end
 
 declare extern type InputContext extends Instance with
@@ -14649,6 +15135,12 @@ declare extern type InputContext extends Instance with
 	Priority: number
 	Sink: boolean
 	function GetInputActions(self): { Instance }
+end
+
+declare extern type InputDebugService extends Instance with
+	function GetDeviceStates(self): { [string]: any }
+	function GetDevices(self): { any }
+	function SetDeviceMonitoringEnabled(self, enabled: boolean): nil
 end
 
 declare extern type InputObject extends Instance with
@@ -14712,6 +15204,9 @@ declare extern type InstanceFileSyncService extends Instance with
 	function GetSyncedInstance(self, filePath: string): Instance
 	function GetSyncingCollaborators(self, instance: Instance): { any }
 	function GetTooltip(self, instance: Instance): string?
+	function ResumeSyncAsync(self, instance: Instance, conflictResolution: EnumSyncConflictResolution?): string
+	function StartSyncAsync(self, instance: Instance, path: string, conflictResolution: EnumSyncConflictResolution?): string
+	function StopSyncAsync(self, instance: Instance): nil
 end
 
 declare extern type InstanceRegistryService extends Instance with
@@ -14877,6 +15372,7 @@ declare extern type Lighting extends Instance with
 	@[deprecated {use = "Lighting:SetMinutesAfterMidnight"}]
 		function setMinutesAfterMidnight(self, minutes: number): nil
 	Ambient: Color3
+	AmbientOcclusionIntensity: number
 	Brightness: number
 	ClockTime: number
 	ColorShift_Bottom: Color3
@@ -14889,6 +15385,7 @@ declare extern type Lighting extends Instance with
 	FogStart: number
 	GeographicLatitude: number
 	GlobalShadows: boolean
+	LightAttenuationMode: EnumLightAttenuationMode
 	LightingChanged: RBXScriptSignal<boolean>
 	LightingStyle: EnumLightingStyle
 	OutdoorAmbient: Color3
@@ -14900,6 +15397,20 @@ declare extern type Lighting extends Instance with
 	function GetMoonPhase(self): number
 	function GetSunDirection(self): Vector3
 	function SetMinutesAfterMidnight(self, minutes: number): nil
+end
+
+declare extern type LinkedInstanceService extends Instance with
+	OverrideStateChanged: RBXScriptSignal<(Instance, ScopedInstanceIdentity, EnumDataModelChangeType, { any })>
+	OverridesCleared: RBXScriptSignal<(Instance, ScopedInstanceIdentity)>
+	function GetLinkedInstances(self, source: Content, options: { [string]: any }?): { any }
+	function GetOverrides(self, scopeRoot: Instance): DataModelDiff
+	function IsLinked(self, instance: Instance): boolean
+	function PublishToAssetAsync(self, root: Instance, options: { [string]: any }?): Content
+	function RevertAttributeOverridesAsync(self, scopeRoot: Instance, identities: { any }, attributeNames: { any }): nil
+	function RevertInstanceOverridesAsync(self, scopeRoot: Instance, identities: { any }): nil
+	function RevertPackageOverridesAsync(self, packageRoots: { any }): nil
+	function RevertPropertyOverridesAsync(self, scopeRoot: Instance, identities: { any }, propertyNames: { any }): nil
+	function Unlink(self, root: Instance): nil
 end
 
 declare extern type LinkingService extends Instance with
@@ -14926,6 +15437,10 @@ declare extern type LiveSyncService extends Instance with
 	HasSyncedInstances: boolean
 	SyncStatusChanged: RBXScriptSignal<Instance>
 	function GetSyncState(self, instance: Instance): ...any
+end
+
+declare extern type LoadedFileService extends Instance with
+	function CompressImageAsync(self, loadedFile: LoadedFile, options: { [string]: any }): { [string]: any }
 end
 
 declare extern type LocalStorageService extends Instance with
@@ -15164,6 +15679,7 @@ declare extern type MarketplaceService extends Instance with
 	PromptRobloxSubscriptionPurchaseRequested: RBXScriptSignal<()>
 	PromptRobuxTransferRequested: RBXScriptSignal<(Instance, string)>
 	PromptRobuxTransferSubscriptionUpsellRequested: RBXScriptSignal<()>
+	PromptRobuxTransferSubscriptionUpsellRequestedV2: RBXScriptSignal<string>
 	PromptSubscriptionPurchaseFinished: RBXScriptSignal<(Player, string, boolean)>
 	PromptSubscriptionPurchaseRequested: RBXScriptSignal<string>
 	PromptVIPServerPurchaseRequested: RBXScriptSignal<()>
@@ -15266,6 +15782,7 @@ declare extern type MaterialService extends Instance with
 	function GetOverrideStatus(self, material: EnumMaterial): EnumPropertyStatus
 	function SetBaseMaterialOverride(self, material: EnumMaterial, name: string): nil
 	function SetCurrentMaterial(self, baseMaterial: EnumMaterial, materialVariant: string): nil
+	function SetUse2022Materials(self, enabled: boolean): nil
 	function ToggleMaterialFillToolEnabled(self): nil
 end
 
@@ -15416,6 +15933,7 @@ end
 
 declare extern type ModelInfoService extends Instance with
 	function GetModelTriangleCount(self, model: Model): number
+	function GetSlimEligibilityProblems(self, model: Model): { any }
 end
 
 declare extern type ModerationService extends Instance with
@@ -15473,6 +15991,63 @@ declare extern type MultipleDocumentInterfaceInstance extends Instance with
 	DataModelSessionEnded: RBXScriptSignal<Instance>
 	DataModelSessionStarted: RBXScriptSignal<Instance>
 	FocusedDataModelSession: DataModelSession
+end
+
+declare extern type NavigationGenerator extends Instance with
+	CFrame: CFrame
+	Enabled: boolean
+	GenerationScope: EnumNavigationGenerationScope
+	Position: Vector3
+	Radius: number
+	WorldCFrame: CFrame
+	WorldPosition: Vector3
+	function AddNavigationMeshConfiguration(self, configuration: NavigationMeshConfiguration): nil
+	function RemoveNavigationMeshConfiguration(self, configuration: NavigationMeshConfiguration): nil
+end
+
+declare extern type NavigationLink extends Instance with
+	Bidirectional: boolean
+	EndAttachment: Attachment
+	Label: string
+	StartAttachment: Attachment
+	TraversalType: string
+end
+
+declare extern type NavigationMeshConfiguration extends Instance with
+	AgentHeight: number
+	AgentMaxSlopeAngle: number
+	AgentMaxStepHeight: number
+	AgentRadius: number
+	SupportedMaterials: string
+end
+
+declare extern type NavigationModifier extends Instance with
+	ClearanceScale: number
+	Label: string
+	Mode: EnumNavigationModifierMode
+end
+
+declare extern type NavigationPathFollower extends Instance with
+	AutoGenerateNavigation: boolean
+	Status: EnumNavigationPathFollowerStatus
+	function AllowAllTraversalTypes(self): nil
+	function EnterLink(self): boolean
+	function ExitLink(self): nil
+	function GetNextPosition(self): Vector3?
+	function GetNextWaypoint(self): { [string]: any }?
+	function GetPreviousWaypoint(self): { [string]: any }?
+	function Reset(self): nil
+	function SetAllowedTraversalTypes(self, types: { any }): nil
+	function SetCosts(self, costs: { [string]: any }): nil
+	function SetDestination(self, destination: Vector3, arrivalRadius: number?): nil
+	function Update(self, position: Vector3): nil
+end
+
+declare extern type NavigationService extends Instance with
+	function CreatePathFollower(self, options: { [string]: any }?): NavigationPathFollower
+	function FindPathAsync(self, start: Vector3, destination: Vector3, options: { [string]: any }?): { [string]: any }
+	function ProjectToNavMesh(self, position: Vector3, options: { [string]: any }?): Vector3?
+	function SnapToNavMesh(self, position: Vector3, options: { [string]: any }?): Vector3?
 end
 
 declare extern type NetworkMarker extends Instance with
@@ -15671,7 +16246,7 @@ declare extern type BasePart extends PVInstance with
 	function CanSetNetworkOwnership(self): (boolean, string)
 	function GetClosestPointOnSurface(self, position: Vector3): Vector3
 	function GetConnectedParts(self, recursive: boolean?): { BasePart }
-	function GetJoints(self): { BasePart }
+	function GetJoints(self): { Instance }
 	function GetMass(self): number
 	function GetNetworkOwner(self): Player?
 	function GetNetworkOwnershipAuto(self): boolean
@@ -15761,8 +16336,10 @@ declare extern type Terrain extends BasePart with
 		function SetWaterCell(self, x: number, y: number, z: number, force: EnumWaterForce, direction: EnumWaterDirection): nil
 	Decoration: boolean
 	ExpandedTerrainResolved: boolean
+	ExpandedTerrainRestartAnnounced: RBXScriptSignal<(number, string, number)>
+	ExpandedTerrainRestartCancelled: RBXScriptSignal<number>
 	GrassLength: number
-	GridBackendReloadRequired: RBXScriptSignal<boolean>
+	GridBackendReloadRequired: RBXScriptSignal<(boolean, EnumRolloutState)>
 	LastUsedModificationMethod: EnumTerrainAcquisitionMethod
 	MaxExtents: Region3int16
 	SmoothVoxelsUpgraded: boolean
@@ -15771,7 +16348,9 @@ declare extern type Terrain extends BasePart with
 	WaterTransparency: number
 	WaterWaveSize: number
 	WaterWaveSpeed: number
+	function AnnounceExpandedTerrainRestart(self, disconnectAt: number): nil
 	function CanSmoothVoxelsBeUpgraded(self): boolean
+	function CancelExpandedTerrainRestart(self): nil
 	function CellCenterToWorld(self, x: number, y: number, z: number): Vector3
 	function CellCornerToWorld(self, x: number, y: number, z: number): Vector3
 	function Clear(self): nil
@@ -16224,8 +16803,19 @@ end
 
 declare extern type ParticleEmitter extends Instance with
 	Acceleration: Vector3
+	AlphaErosion: NumberSequence
+	BaseWarpStrength: NumberSequence
 	Brightness: number
 	Color: ColorSequence
+	DetailContent: Content
+	DetailEnabled: boolean
+	DetailRotSpeed: NumberRange
+	DetailRotation: NumberRange
+	DetailScrollSpeedX: NumberSequence
+	DetailScrollSpeedY: NumberSequence
+	DetailSize: NumberSequence
+	DetailSquash: NumberSequence
+	DetailWarpStrength: NumberSequence
 	Drag: number
 	EmissionDirection: EnumNormalId
 	Enabled: boolean
@@ -16261,6 +16851,14 @@ declare extern type ParticleEmitter extends Instance with
 	TimeScale: number
 	Transparency: NumberSequence
 	VelocityInheritance: number
+	WarpContent: Content
+	WarpEnabled: boolean
+	WarpRotSpeed: NumberRange
+	WarpRotation: NumberRange
+	WarpScrollSpeedX: NumberSequence
+	WarpScrollSpeedY: NumberSequence
+	WarpSize: NumberSequence
+	WarpSquash: NumberSequence
 	WindAffectsDrag: boolean
 	ZOffset: number
 	function Clear(self): nil
@@ -16270,9 +16868,20 @@ end
 
 declare extern type ParticleEmitter2D extends Instance with
 	Acceleration: Vector2
+	AlphaErosion: NumberSequence
+	BaseWarpStrength: NumberSequence
 	Blend: number
 	Brightness: number
 	Color: ColorSequence
+	DetailContent: Content
+	DetailEnabled: boolean
+	DetailRotSpeed: NumberRange
+	DetailRotation: NumberRange
+	DetailScrollSpeedX: NumberSequence
+	DetailScrollSpeedY: NumberSequence
+	DetailSize: NumberSequence
+	DetailSquash: NumberSequence
+	DetailWarpStrength: NumberSequence
 	Drag: number
 	EmissionAngle: number
 	EmissionMode: EnumParticleEmitter2DEmissionMode
@@ -16299,6 +16908,14 @@ declare extern type ParticleEmitter2D extends Instance with
 	TextureContent: Content
 	TimeScale: number
 	Transparency: NumberSequence
+	WarpContent: Content
+	WarpEnabled: boolean
+	WarpRotSpeed: NumberRange
+	WarpRotation: NumberRange
+	WarpScrollSpeedX: NumberSequence
+	WarpScrollSpeedY: NumberSequence
+	WarpSize: NumberSequence
+	WarpSquash: NumberSequence
 	ZIndex: number
 	function Clear(self): nil
 	function Emit(self, particleCount: number?): nil
@@ -16396,10 +17013,14 @@ declare extern type PerformanceControlService extends Instance with
 end
 
 declare extern type PermissionsService extends Instance with
+	PermissionsChanged: RBXScriptSignal<()>
+	function GetAgentFileAccessGrantsAsync(self): { any }
+	function GetFileAccessGrantsAsync(self): { any }
 	function GetIsThirdPartyAssetAllowed(self): boolean
 	function GetIsThirdPartyPurchaseAllowed(self): boolean
 	function GetIsThirdPartyTeleportAllowed(self): boolean
 	function GetPermissions(self, assetId: string): { any }
+	function RemoveFileAccessGrantAsync(self, pluginId: string, path: string): boolean
 	function SetPermissions(self, assetId: string, permissions: { any }): nil
 end
 
@@ -16457,6 +17078,7 @@ declare extern type PhysicsSettings extends Instance with
 	AreTimestepsShown: boolean
 	AreUnalignedPartsShown: boolean
 	AreWorldCoordsShown: boolean
+	CollisionGeomColorByMemory: boolean
 	CollisionGeomDrawOriginalParts: boolean
 	CollisionGeomMatchPartTransparency: boolean
 	CollisionGeomOverlayTransparency: number
@@ -16503,7 +17125,42 @@ end
 
 declare extern type PlaceSettings extends Instance with
 	function GetActiveRollouts(self): { any }
+	function GetCustomBodyTypeScale(self): NumberRange
+	function GetCustomHeadScale(self): NumberRange
+	function GetCustomHeight(self): NumberRange
+	function GetCustomHeightScale(self): NumberRange
+	function GetCustomProportionsScale(self): NumberRange
+	function GetCustomWidthScale(self): NumberRange
+	function GetEnableClimbing(self): boolean
+	function GetEnableCrouching(self): boolean
+	function GetEnableFallingDown(self): boolean
+	function GetEnableGettingUp(self): boolean
+	function GetEnableJumping(self): boolean
+	function GetEnableRunning(self): boolean
+	function GetEnableSitting(self): boolean
+	function GetEnableSprinting(self): boolean
+	function GetEnableSwimming(self): boolean
+	function GetEnableTurning(self): boolean
+	function GetHitAndTouchDetectionMode(self): EnumAvatarSettingsHitAndTouchDetectionMode
 	function GetRolloutState(self, rolloutName: string): any
+	function PublishToExperience(self): nil
+	function SetCustomBodyTypeScale(self, value: NumberRange): nil
+	function SetCustomHeadScale(self, value: NumberRange): nil
+	function SetCustomHeight(self, value: NumberRange): nil
+	function SetCustomHeightScale(self, value: NumberRange): nil
+	function SetCustomProportionsScale(self, value: NumberRange): nil
+	function SetCustomWidthScale(self, value: NumberRange): nil
+	function SetEnableClimbing(self, enabled: boolean): nil
+	function SetEnableCrouching(self, enabled: boolean): nil
+	function SetEnableFallingDown(self, enabled: boolean): nil
+	function SetEnableGettingUp(self, enabled: boolean): nil
+	function SetEnableJumping(self, enabled: boolean): nil
+	function SetEnableRunning(self, enabled: boolean): nil
+	function SetEnableSitting(self, enabled: boolean): nil
+	function SetEnableSprinting(self, enabled: boolean): nil
+	function SetEnableSwimming(self, enabled: boolean): nil
+	function SetEnableTurning(self, enabled: boolean): nil
+	function SetHitAndTouchDetectionMode(self, hitAndTouchDetectionMode: EnumAvatarSettingsHitAndTouchDetectionMode): nil
 	function SetRolloutState(self, rolloutName: string, state: any): nil
 end
 
@@ -16553,6 +17210,8 @@ declare extern type Player extends Instance with
 		function loadBoolean(self, key: string): boolean
 	@[deprecated {use = "Player:LoadCharacterAsync"}]
 		function LoadCharacter(self): nil
+	@[deprecated {use = "Player:LoadCharacterAsync"}]
+		function LoadCharacterBlocking(self): nil
 	@[deprecated {use = "Player:LoadCharacterWithHumanoidDescriptionAsync"}]
 		function LoadCharacterWithHumanoidDescription(self, humanoidDescription: HumanoidDescription, assetTypeVerification: EnumAssetTypeVerification?): nil
 	@[deprecated {use = "Player:LoadInstance"}]
@@ -16644,6 +17303,7 @@ declare extern type Player extends Instance with
 	OsPlatform: string
 	PartyId: string
 	PlatformName: string
+	Presence: EnumPlayerPresence
 	RemoteFriendRequestSignal: RBXScriptSignal<(number, EnumFriendRequestEvent)>
 	RemoteInsert: RBXScriptSignal<(string, Vector3)>
 	ReplicationFocus: Instance?
@@ -16653,7 +17313,7 @@ declare extern type Player extends Instance with
 	SimulationRadiusChanged: RBXScriptSignal<number>
 	StatsAvailable: RBXScriptSignal<string>
 	StreamingPinComplete: RBXScriptSignal<Instance>
-	Team: Team
+	Team: Team?
 	TeamColor: BrickColor
 	Teleported: boolean
 	TeleportedIn: boolean
@@ -16686,12 +17346,12 @@ declare extern type Player extends Instance with
 	function GetUnder13(self): boolean
 	function HasAppearanceLoaded(self): boolean
 	function HasBlockedPlayer(self, fromPlayer: number): boolean
+	function HasSpawnEffectPlayed(self): boolean
 	function IsFriendsWithAsync(self, userId: (User | number)): boolean
 	function IsInGroupAsync(self, groupId: number): boolean
 	function IsVerified(self, level: EnumVerifiedLevel?): boolean
 	function Kick(self, message: string?): nil
 	function LoadCharacterAsync(self): nil
-	function LoadCharacterBlocking(self): nil
 	function LoadCharacterWithAvatarRulesAsync(self, avatarRules: any): nil
 	function LoadCharacterWithHumanoidDescriptionAsync(self, humanoidDescription: HumanoidDescription, assetTypeVerification: EnumAssetTypeVerification?): nil
 	function Move(self, walkDirection: Vector3, relativeToCamera: boolean?): nil
@@ -16730,6 +17390,7 @@ declare extern type PlayerEmulatorService extends Instance with
 	EmulatedCountryCode: string
 	EmulatedGameLocale: string
 	PlayerEmulationEnabled: boolean
+	PrerollAdEnabled: boolean
 	PseudolocalizationEnabled: boolean
 	TextElongationFactor: number
 	function GetEmulatedPolicyInfo(self): { [string]: any }
@@ -16738,6 +17399,12 @@ declare extern type PlayerEmulatorService extends Instance with
 end
 
 declare extern type PlayerHydrationService extends Instance with
+end
+
+declare extern type PlayerRole extends Instance with
+	Color: Color3
+	Priority: number
+	Text: string
 end
 
 declare extern type PlayerScripts extends Instance with
@@ -16783,6 +17450,7 @@ declare extern type Players extends Instance with
 		function players(self): { Instance }
 	@deprecated
 		function GetCharacterAppearanceAsync(self, userId: (User | number)): Model
+	AdPlayingChanged: RBXScriptSignal<boolean>
 	BanningEnabled: boolean
 	BubbleChat: boolean
 	CharacterAutoLoads: boolean
@@ -16822,6 +17490,7 @@ declare extern type Players extends Instance with
 	function GetProfileConfigurationFromUserIdAsync(self, userId: (User | number)): { [string]: any }
 	function GetUserIdFromNameAsync(self, userName: string): number
 	function GetUserThumbnailAsync(self, userId: (User | number), thumbnailType: EnumThumbnailType, thumbnailSize: EnumThumbnailSize): (string, boolean)
+	function IsAdPlaying(self): boolean
 	function ReportAbuse(self, player: Player, reason: string, optionalMessage: string): nil
 	function ReportAbuseV3(self, player: Player, jsonTags: string): nil
 	function ReportAvatarAbuse(self, targetUserId: number, tags: { [string]: any }): nil
@@ -16876,6 +17545,7 @@ declare extern type Plugin extends Instance with
 	function GetPreinitPayload(self): any
 	function GetSelectedRibbonTool(self): EnumRibbonTool
 	function GetSetting(self, key: string): any
+	function GetSettingAsync(self, key: string): any
 	function GetUri(self): { [string]: any }
 	function ImportFbxAnimationAsync(self, rigModel: Instance, isR15: boolean?): Instance
 	function ImportFbxRigAsync(self, isR15: boolean?): Instance
@@ -16902,6 +17572,7 @@ declare extern type Plugin extends Instance with
 	function SetItem(self, key: string, value: any): nil
 	function SetReady(self): nil
 	function SetSetting(self, key: string, value: any): nil
+	function SetSettingAsync(self, key: string, value: any): nil
 	function StartDecalDrag(self, decal: Instance): nil
 	function StartDrag(self, dragData: { [string]: any }): nil
 	function StopAllSounds(self): nil
@@ -16931,6 +17602,10 @@ declare extern type PluginConnectionService extends Instance with
 end
 
 declare extern type PluginDebugService extends Instance with
+	function DebugPluginAsync(self, pluginId: string): nil
+	function DiscardPluginAsync(self, pluginId: string): nil
+	function ReloadPluginAsync(self, pluginId: string): nil
+	function SavePluginAsync(self, pluginId: string, expectedRevision: string?): ...any
 end
 
 declare extern type PluginDragEvent extends Instance with
@@ -16977,6 +17652,17 @@ end
 
 declare extern type PluginPolicyService extends Instance with
 	function GetPluginPolicy(self, pluginName: string): { [string]: any }
+end
+
+declare extern type PluginService extends Instance with
+	function CreatePluginAsync(self, name: string): string
+	function DeleteLocalPluginAsync(self, pluginId: string, expectedRevision: string): nil
+	function GetLocalPluginRevisionAsync(self, pluginId: string): string
+	function InstallCloudPluginAsync(self, assetId: number): nil
+	function ListBuiltInPluginsAsync(self): { any }
+	function ListCloudPluginsAsync(self): { any }
+	function ListLocalPluginsAsync(self): { any }
+	function UninstallCloudPluginAsync(self, pluginId: string): nil
 end
 
 declare extern type PluginToolbar extends Instance with
@@ -17055,6 +17741,8 @@ end
 
 declare extern type ColorCorrectionEffect extends PostEffect with
 	Brightness: number
+	ColorLutContent: Content
+	ColorLutIntensity: number
 	Contrast: number
 	Saturation: number
 	TintColor: Color3
@@ -17110,6 +17798,7 @@ declare extern type ProximityPrompt extends Instance with
 	ActionText: string
 	AutoLocalize: boolean
 	ClickablePrompt: boolean
+	CollisionGroup: string
 	Enabled: boolean
 	Exclusivity: EnumProximityPromptExclusivity
 	GamepadKeyCode: EnumKeyCode
@@ -17157,6 +17846,14 @@ declare extern type PublishService extends Instance with
 	function PublishDescendantAssets(self, instance: Instance): boolean
 	function PublishDescendantAssetsAsync(self, instance: Instance): boolean
 	function TagEmoteAnimation(self, instance: Instance): nil
+end
+
+declare extern type QueueMessage extends Instance with
+	Id: string
+	IsFinalDelivery: boolean
+	Key: string
+	PublishedAt: number
+	function GetValue(self): any
 end
 
 declare extern type QueueService extends Instance with
@@ -17467,6 +18164,7 @@ declare extern type RunService extends Instance with
 	function GetCoreScriptVersion(self): string
 	function GetPhysicsStepId(self): number
 	function GetPredictionStatus(self, context: Instance): EnumPredictionStatus
+	function GetRobloxArchitecture(self): string
 	function GetRobloxClientChannel(self): string
 	function GetRobloxClientIxpEnrolledExperiments(self): string
 	function GetRobloxGuiFocused(self): boolean
@@ -17623,6 +18321,15 @@ declare extern type ScriptDebuggerService extends Instance with
 	function SetExceptionBreakMode(self, breakMode: EnumDebugBreakModeType): nil
 end
 
+declare extern type ScriptDiagnosticsService extends Instance with
+	ActiveDocumentChanged: RBXScriptSignal<string>
+	DiagnosticsChanged: RBXScriptSignal<{ any }>
+	function GetActiveDocumentUri(self): string
+	function GetDiagnostics(self): { any }
+	function OpenDiagnostic(self, uri: string, diagnosticIndex: number, tempTab: boolean?): nil
+	function OpenDiagnosticLink(self, uri: string, diagnosticIndex: number): nil
+end
+
 declare extern type ScriptDocument extends Instance with
 	SelectionChanged: RBXScriptSignal<(number, number, number, number)>
 	ViewportChanged: RBXScriptSignal<(number, number)>
@@ -17666,6 +18373,7 @@ declare extern type ScriptEditorService extends Instance with
 	function GetScriptDocuments(self): { Instance }
 	function IsAutocompleteCallbackRegistered(self, name: string): boolean
 	function IsScriptAnalysisCallbackRegistered(self, name: string): boolean
+	function OpenContentMapTextAsync(self, path: string, options: { [string]: any }?): ...any
 	function OpenScriptDocumentAsync(self, script: LuaSourceContainer, options: { [string]: any }?): ...any
 	function OpenStringValueDocumentAsync(self, stringValue: StringValue, options: { [string]: any }?): ...any
 	function OpenTemporaryDocumentAsync(self, scriptId: string, initialContent: string, options: { [string]: any }?): ...any
@@ -17753,6 +18461,7 @@ declare extern type ControllerPartSensor extends ControllerSensor with
 	SensedMaterial: EnumMaterial
 	SensedPart: BasePart?
 	SensorMode: EnumSensorMode
+	function GetExtents(self): (Vector3, Vector3)
 end
 
 declare extern type FluidForceSensor extends SensorBase with
@@ -17773,6 +18482,7 @@ end
 declare extern type SerializationService extends Instance with
 	function DeserializeInstancesAsync(self, buffer: buffer): { Instance }
 	function DeserializeValue(self, buffer: buffer, format: EnumSerializationFormat?): any
+	function ExportContentToBufferAsync(self, instances: { Instance }, format: EnumContentExportFormat, params: { [string]: any }?): { [string]: any }
 	function SerializeInstancesAsync(self, inputInstances: { Instance }): buffer
 	function SerializeValue(self, value: any, format: EnumSerializationFormat?): buffer
 end
@@ -17805,6 +18515,7 @@ declare extern type DataModel extends ServiceProvider with
 		function IsGearTypeAllowed(self, gearType: EnumGearType): boolean
 	@deprecated
 		function SavePlace(self, saveFilter: EnumSaveFilter?): boolean
+	ClientMemoryPressureChanged: RBXScriptSignal<EnumMemoryPressure>
 	CreatorId: number
 	CreatorType: EnumCreatorType
 	Environment: string
@@ -17844,6 +18555,7 @@ declare extern type DataModel extends ServiceProvider with
 	function GetPioneerRootPlaceId(self): number
 	function GetPioneerSource(self): EnumPioneerSource
 	function GetPlaySessionId(self): string
+	function GetVipServerNumericId(self): number
 	function HttpGetAsync(self, url: string, httpRequestType: EnumHttpRequestType?): string
 	function HttpPostAsync(self, url: string, data: string, contentType: string?, httpRequestType: EnumHttpRequestType?): string
 	function InsertObjectsAndJoinIfLegacyAsync(self, url: ContentId): { Instance }
@@ -17905,6 +18617,9 @@ declare extern type SessionService extends Instance with
 	function SessionExists(self, sid: string): boolean
 	function SetMetadata(self, sid: string, key: string, value: any, context: string?): nil
 	function SetSession(self, parentSid: string, childSid: string, tag: string, context: string?): nil
+end
+
+declare extern type SessionStorage extends Instance with
 end
 
 declare extern type SharedTableRegistry extends Instance with
@@ -17974,22 +18689,22 @@ end
 declare extern type SocialService extends Instance with
 	@[deprecated {use = "SocialService:PromptLinkSharingAsync"}]
 		function PromptLinkSharing(self, player: Player, options: LinkSharingOptions?): ...any
-	CallInviteStateChanged: RBXScriptSignal<(Instance, EnumInviteState)>
+	@deprecated
+		function CanSendCallInviteAsync(self, player: Instance): boolean
+	@deprecated
+		function PromptPhoneBook(self, player: Instance, tag: string): nil
 	GameInvitePromptClosed: RBXScriptSignal<(Instance, { any })>
-	OnCallInviteInvoked: (tag: string, callParticipantIds: { any }) -> Instance
 	OpenShareSheetWithLink: RBXScriptSignal<string>
-	PhoneBookPromptClosed: RBXScriptSignal<Instance>
 	PlayerPartyDataChanged: RBXScriptSignal<string>
 	PromptInviteRequested: RBXScriptSignal<(Instance, Instance)>
 	PromptIrisInviteRequested: RBXScriptSignal<(Instance, string)>
 	SelfViewHidden: RBXScriptSignal<()>
 	SelfViewVisible: RBXScriptSignal<EnumSelfViewPosition>
 	ShareSheetClosed: RBXScriptSignal<Player>
-	ShowPromptFeedbackSubmission: RBXScriptSignal<EnumFeedbackType>
+	ShowPromptFeedbackSubmission: RBXScriptSignal<(EnumFeedbackType, { [string]: any }?)>
 	ShowPromptFeedbackUnavailable: RBXScriptSignal<(string, EnumFeedbackType)>
 	ShowPromptRsvpToEvent: RBXScriptSignal<string>
 	ShowRateExperiencePrompt: RBXScriptSignal<()>
-	function CanSendCallInviteAsync(self, player: Instance): boolean
 	function CanSendGameInviteAsync(self, player: Player, recipientId: (User | number)?): boolean
 	function GetEventRsvpStatusAsync(self, eventId: string): EnumRsvpStatus
 	function GetExperienceEventAsync(self, eventId: string): { [string]: any }?
@@ -18004,7 +18719,6 @@ declare extern type SocialService extends Instance with
 	function PromptFeedbackSubmissionAsync(self, options: { [string]: any }?): nil
 	function PromptGameInvite(self, player: Player, experienceInviteOptions: Instance?): nil
 	function PromptLinkSharingAsync(self, player: Player, options: LinkSharingOptions?): ...any
-	function PromptPhoneBook(self, player: Instance, tag: string): nil
 	function PromptRateExperienceAsync(self): EnumExperienceRatingResult
 	function PromptRsvpToEventAsync(self, eventId: string): EnumRsvpStatus
 	function PromptRsvpToEventCompleted(self, eventId: string, success: boolean, rsvpStatus: EnumRsvpStatus, previousRsvpStatus: EnumRsvpStatus?): nil
@@ -18224,7 +18938,7 @@ end
 
 declare extern type StandardQueue extends Instance with
 	function BatchCommitAsync(self, group: string, messageIds: { any }): nil
-	function PublishAsync(self, data: any, messageKey: string?): nil
+	function PublishAsync(self, messageValue: any, messageKey: string?): nil
 	function SubscribeAsync(self, group: string, callback: ((...any) -> ...any)): RBXScriptConnection
 end
 
@@ -18289,6 +19003,8 @@ declare extern type StarterPlayer extends Instance with
 	PlayerModuleStatus: number
 	UserEmotesEnabled: boolean
 	function ClearDefaults(self): nil
+	function GetLoadCharacterLayeredClothing(self): EnumLoadCharacterLayeredClothing
+	function SetLoadCharacterLayeredClothing(self, mode: EnumLoadCharacterLayeredClothing): nil
 end
 
 declare extern type StarterPlayerScripts extends Instance with
@@ -18376,15 +19092,22 @@ end
 declare extern type Studio extends Instance with
 	ActionOnAutoResumeSync: EnumActionOnAutoResumeSync
 	ActionOnStopSync: EnumActionOnStopSync
+	AutoPlayAnimatedImages: boolean
 	AutoUpdateEnabled: boolean
 	AutocompleteAcceptanceBehavior: EnumCompletionAcceptanceBehavior
 	CameraAltLeftMouseToRotate: boolean
+	CameraFocusFillPercent: number
 	CameraKeyMoveSmoothing: boolean
+	CameraLogarithmicZoom: boolean
+	CameraMode: EnumStudioCameraMode
 	CameraMouseMultiplier: number
 	CameraNavigationModel: EnumCameraNavigationModel
+	CameraNavigationModelLocked: boolean
+	CameraRotateCursorLock: EnumCameraRotateCursorLock
 	CameraRotateShiftFactor: number
 	CameraShiftFactor: number
 	CameraTweenFocus: boolean
+	CameraZoomStep: number
 	CameraZoomToMousePosition: boolean
 	CommandBarEnterExec: boolean
 	CommandBarFont: QFont
@@ -18455,6 +19178,7 @@ declare extern type Studio extends Instance with
 	ZAxisColor: Color3
 	["Active Color"]: Color3
 	["Active Hover Over Color"]: Color3
+	["Allow Local Plugins To Create Assets"]: boolean
 	["Always Save Script Changes"]: boolean
 	["Animate Hover Over"]: boolean
 	["Animation Skeleton Scale"]: number
@@ -18473,6 +19197,7 @@ declare extern type Studio extends Instance with
 	["Bracket Color"]: Color3
 	["Built-in Function Color"]: Color3
 	["Camera Mouse Wheel Speed"]: number
+	["Camera Orbit Speed"]: number
 	["Camera Pan Speed"]: number
 	["Camera Shift Speed"]: number
 	["Camera Speed Adjust Binding"]: EnumCameraSpeedAdjustBinding
@@ -18616,6 +19341,7 @@ end
 declare extern type StudioCameraService extends Instance with
 	FocusDistance: number
 	FocusStateChanged: RBXScriptSignal<()>
+	GraspDistance: number
 	LockCameraSpeed: boolean
 	LoggingEnabled: boolean
 	OnMouseCaptureBegin: RBXScriptSignal<()>
@@ -18661,12 +19387,14 @@ declare extern type StudioDeviceSimulatorService extends Instance with
 	function GetPixelDensityAsync(self): number
 	function GetResolutionAsync(self): Vector2
 	function GetScalingModeAsync(self): EnumDeviceSimulatorScalingMode
+	function GetSimulatorStateAsync(self, simulatorName: string): { [string]: any }
 	function RemoveDeviceAsync(self, deviceId: string): nil
 	function SetDeviceAsync(self, deviceId: string): nil
 	function SetOrientationAsync(self, orientation: EnumScreenOrientation): nil
 	function SetPixelDensityAsync(self, density: number): nil
 	function SetResolutionAsync(self, width: number, height: number): nil
 	function SetScalingModeAsync(self, mode: EnumDeviceSimulatorScalingMode): nil
+	function SetSimulatorControlAsync(self, simulatorName: string, controlId: string, value: any): nil
 	function StopSimulationAsync(self): nil
 	function UpdateDeviceAsync(self, deviceId: string, config: { [string]: any }): nil
 end
@@ -18725,6 +19453,7 @@ declare extern type StudioService extends Instance with
 		function PromptImportFile(self, fileTypeFilter: { any }?): Instance
 	@[deprecated {use = "StudioService:PromptImportFilesAsync"}]
 		function PromptImportFiles(self, fileTypeFilter: { any }?): { Instance }
+	AccessRevoked: RBXScriptSignal<string>
 	ActiveScript: Instance
 	AlignDraggedObjects: boolean
 	DraggerSolveConstraints: boolean
@@ -18762,6 +19491,8 @@ declare extern type StudioService extends Instance with
 	function IsPluginInstalled(self, assetId: number): boolean
 	function IsPluginUpToDate(self, assetId: number, currentAssetVersion: number): boolean
 	function OpenInBrowser_DONOTUSE(self, url: string): nil
+	function PromptAccessDirectoryAsync(self, reason: string, mountDir: string, options: { [string]: any }?): string?
+	function PromptAccessFilesAsync(self, reason: string, mountDir: string, options: { [string]: any }?): { any }?
 	function PromptImportFileAsync(self, fileTypeFilter: { any }?): Instance
 	function PromptImportFilesAsync(self, fileTypeFilter: { any }?): { Instance }
 	function SetPluginEnabled(self, assetId: number, state: boolean): nil
@@ -18933,6 +19664,7 @@ declare extern type TeleportAsyncResult extends Instance with
 end
 
 declare extern type TeleportOptions extends Instance with
+	ForcePublicServer: boolean
 	ReservedServerId: string
 	ServerInstanceId: string
 	VipServerId: string
@@ -19051,6 +19783,7 @@ declare extern type TestService extends Instance with
 	function GetTestControls(self, providerName: string): { [string]: any }
 	function ListTests(self): { any }
 	function Message(self, text: string, source: Instance?, line: number?): nil
+	function RegisterRunner(self, name: string, runner: { [string]: any }): nil
 	function RegisterSuite(self, suiteName: string, options: { [string]: any }?): TestSuite
 	function RegisterTest(self, testName: string, callback: ((...any) -> ...any), options: { [string]: any }?): TestCase
 	function RequestValidationAsync(self, module: string, artifactName: string, options: any): ...any
@@ -19090,15 +19823,17 @@ declare extern type TextChannel extends Instance with
 	function AddUserAsync(self, userId: (User | number)): ...any
 	function DisplaySystemMessage(self, systemMessage: string, metadata: string?): TextChatMessage
 	function SendAsync(self, message: string, metadata: string?): TextChatMessage
-	function SendDictatedSpeechAsync(self, message: string): TextChatMessage
-	function SendInternalAsync(self, message: string, metadata: string?): TextChatMessage
-	function SendPresetAsync(self, presetId: string): TextChatMessage
+	function SendDictatedSpeechAsync(self, message: string, telemetryData: { [string]: any }?): TextChatMessage
+	function SendInternalAsync(self, message: string, metadata: string?, telemetryData: { [string]: any }?): TextChatMessage
+	function SendPresetAsync(self, presetId: string, telemetryData: { [string]: any }?): TextChatMessage
 	function SetDirectChatRequester(self, requester: Player): nil
 end
 
 declare extern type TextChatCommand extends Instance with
 	AutocompleteVisible: boolean
+	DeliverMessage: boolean
 	Enabled: boolean
+	MatchMode: EnumTextChatCommandMatchMode
 	PrimaryAlias: string
 	SecondaryAlias: string
 	Triggered: RBXScriptSignal<(TextSource, string)>
@@ -19280,7 +20015,7 @@ declare extern type TextChatService extends Instance with
 	function HasAllocatedUniverseChatContext(self, context: string): boolean
 	function IsProtectedChatEnabled(self): boolean
 	function OnUserChatSettingUpdateAsync(self, featureName: string, featureValue: string): boolean
-	function SendDictatedSpeechUniverseChatAsync(self, text: string): TextChatMessage
+	function SendDictatedSpeechUniverseChatAsync(self, text: string, telemetryData: { [string]: any }?): TextChatMessage
 	function SendEnableChatButtonClicked(self): nil
 	function SendEnableChatButtonShown(self): nil
 	function SendExpChatLoadSuccess(self, loadingLatency: number, extras: { [string]: any }?, chatWindowType: string?, textChannelWindowName: string?): nil
@@ -19288,8 +20023,8 @@ declare extern type TextChatService extends Instance with
 	function SendExpChatWindowScroll(self, chatWindowType: string?, textChannelWindowName: string?): nil
 	function SendExpChatWindowStatusChange(self, timeClosed: number, timeOpen: number, timeBackgroundIdle: number, timeTextIdle: number, chatWindowType: string?, textChannelWindowName: string?): nil
 	function SendTextChatCommandClientSent(self, textChatCommandName: string, chatWindowType: string?, textChannelWindowName: string?): nil
-	function SendUniverseChatMessageAsync(self, text: string, metadata: string): TextChatMessage
-	function SendUniverseChatPresetAsync(self, presetId: string): TextChatMessage
+	function SendUniverseChatMessageAsync(self, text: string, metadata: string, telemetryData: { [string]: any }?): TextChatMessage
+	function SendUniverseChatPresetAsync(self, presetId: string, telemetryData: { [string]: any }?): TextChatMessage
 	function setModerationModeEnabled(self, userId: number, enabled: boolean): boolean
 end
 
@@ -19473,6 +20208,7 @@ end
 declare extern type TweenService extends Instance with
 	function Create(self, instance: Instance, tweenInfo: TweenInfo, propertyTable: { [string]: any }): Tween
 	function GetValue(self, alpha: number, easingStyle: EnumEasingStyle, easingDirection: EnumEasingDirection): number
+	function GetValueFromTweenInfo(self, tweenInfo: TweenInfo, alpha: number): number
 	function SmoothDamp(self, current: any, target: any, velocity: any, smoothTime: number, maxSpeed: number?, dt: number?): (any, any)
 end
 
@@ -19497,6 +20233,7 @@ declare extern type UGCValidationService extends Instance with
 	function DoesSurfaceAppearanceMatchTexturePackAsync(self, surfaceAppearance: SurfaceAppearance): boolean
 	function FetchAssetWithFormat(self, url: ContentId, assetFormat: string): { Instance }
 	function GetBoundingBoxManipulationData(self, partMeshObjects: { any }, partCFs: { any }, meshScales: { any }): { [any]: any }
+	function GetCurveAnimationRenderedFrames(self, curveAnimation: Instance, templateRig: Model, classicTemplateRig: Model, maxDuration: number): { [string]: any }
 	function GetDynamicHeadEditableMeshInactiveControls(self, editableMesh: EditableMesh, controlNames: { any }): ...any
 	function GetEditableCagingRelevancyMetrics(self, innerCage: EditableMesh, outerCage: EditableMesh, refMesh: EditableMesh, offsetInner: Vector3, offsetOuter: Vector3): ...any
 	function GetEditableImageSize(self, editableImage: EditableImage): Vector2
@@ -19946,6 +20683,7 @@ declare extern type VRService extends Instance with
 	VRDeviceAvailable: boolean
 	VRDeviceName: string
 	VREnabled: boolean
+	VRSessionActive: boolean
 	VRSessionState: EnumVRSessionState
 	function GetTouchpadMode(self, pad: EnumVRTouchpad): EnumVRTouchpadMode
 	function GetUserCFrame(self, type: EnumUserCFrame): CFrame
@@ -20089,6 +20827,7 @@ declare extern type VideoPlayer extends Instance with
 	DidEnd: RBXScriptSignal<()>
 	DidLoop: RBXScriptSignal<()>
 	InternalVideoUsage: EnumInternalVideoUsage
+	InternalVideoUsageLabel: string
 	IsLoaded: boolean
 	IsPlaying: boolean
 	Looping: boolean
@@ -20118,6 +20857,21 @@ declare extern type VideoService extends Instance with
 	GameStreamingResolutionReady: RBXScriptSignal<()>
 	function CreateVideoSamplerAsync(self, content: Content, options: { [string]: any }?): VideoSampler
 	function GameStreamingEnabled(self): boolean
+end
+
+declare extern type VirtualFileSystem extends Instance with
+	function CreateDirectoryAsync(self, path: string, options: { [string]: any }?): nil
+	function ExistsAsync(self, path: string): boolean
+	function GetInfoAsync(self, path: string): { [string]: any }
+	function GetMountsAsync(self): { any }
+	function GetRealPathAsync(self, path: string): string
+	function ListAsync(self, path: string): { any }
+	function ListInfoAsync(self, path: string): { any }
+	function MountAsync(self, realPath: string, pluginPath: string, options: { [string]: any }?): string
+	function ReadAsync(self, path: string): buffer
+	function RemoveAsync(self, path: string, options: { [string]: any }?): nil
+	function UnmountAsync(self, pluginPath: string): nil
+	function WriteAsync(self, path: string, contents: buffer, options: { [string]: any }?): nil
 end
 
 declare extern type VirtualInputManager extends Instance with
@@ -20293,6 +21047,7 @@ declare extern type WeldConstraint extends Instance with
 end
 
 declare extern type WindowProtocolService extends Instance with
+	OnFullscreenChanged: RBXScriptSignal<(number, boolean)>
 	OnWindowStateChanged: RBXScriptSignal<(number, EnumWindowState)>
 	function BeginDrag(self, windowId: number): nil
 	function Close(self, windowId: number): nil
@@ -20302,12 +21057,14 @@ declare extern type WindowProtocolService extends Instance with
 	function GetTitleBarMode(self, windowId: number): EnumTitleBarMode
 	function GetWindowState(self, windowId: number): EnumWindowState
 	function IsAvailable(self): boolean
+	function IsFullscreen(self, windowId: number): boolean
 	function Maximize(self, windowId: number): nil
 	function Minimize(self, windowId: number): nil
 	function OnDragAreaDoubleClicked(self, windowId: number): nil
 	function OnDragAreaRightClicked(self, windowId: number): nil
 	function Restore(self, windowId: number): nil
 	function SetCustomTitleBarHeight(self, windowId: number, height: number): nil
+	function SetFullscreen(self, windowId: number, enabled: boolean, context: { [string]: any }): boolean
 	function SetTitleBarMode(self, windowId: number, mode: EnumTitleBarMode): nil
 	function ShouldRenderTitleBarControlsNatively(self): boolean
 end
@@ -20326,6 +21083,14 @@ declare extern type WrapTextureTransfer extends Instance with
 	UVMaxBound: Vector2
 	UVMinBound: Vector2
 	function PrepareProjectionMeshDataAsync(self): nil
+end
+
+declare extern type LoadedFile extends Object with
+	function CreateDataModelContentAsync(self): Content
+	function Destroy(self): nil
+	function GetMimeType(self): string
+	function GetSizeBytes(self): number
+	function ReadBytesAsync(self, start: number?, length: number?): buffer
 end
 
 declare extern type Logger extends Object with
@@ -20356,10 +21121,19 @@ end
 declare extern type ParticipantHandle extends Object with
 	function Click(self, x: number, y: number): string
 	function InputText(self, text: string, enter: boolean?): string
+	function InvokePluginCommand(self, command: string, args: { [string]: any }?): string
 	function Launch(self, options: { [string]: any }?): string
 	function Screenshot(self, name: string): string
 	function Scroll(self, direction: string, power: number?): string
 	function Shutdown(self): string
+end
+
+declare extern type PickedFile extends Object with
+	function Destroy(self): nil
+	function GetExtension(self): string
+	function GetMimeType(self): string
+	function GetName(self): string
+	function LoadAsync(self, options: { [string]: any }?): { [string]: any }
 end
 
 declare extern type PluginConnection extends Object with
@@ -20368,6 +21142,12 @@ declare extern type PluginConnection extends Object with
 	Type: EnumPluginConnectionTargetType
 	function BindToMessage(self, callbackFunction: ((...any) -> ...any)): RBXScriptConnection
 	function SendMessage(self, message: any): nil
+end
+
+declare extern type SceneSnapshot extends Object with
+	function GetEnvironment(self): { [string]: any }
+	function GetRoots(self): { Instance }
+	function GetSourceGuid(self, instance: Instance): string
 end
 
 declare extern type StudioActionOverride extends Object with
@@ -20412,6 +21192,12 @@ declare extern type TestCase extends Object with
 	function RequireLegacy(self, condition: boolean, message: string?, source: Instance?, line: number?): nil
 end
 
+declare extern type TestDiscovery extends Object with
+	function DeclareTest(self, test: { [string]: any }): string
+	function IsOpen(self): boolean
+	function ReportError(self, source: Instance, message: string): string
+end
+
 declare extern type TestExecutionContext extends Object with
 	function Skip(self, reason: string?): nil
 end
@@ -20440,14 +21226,23 @@ declare extern type TestResult extends Object with
 	function GetTestTags(self): { any }
 end
 
+declare extern type TestRunRequest extends Object with
+	function GetTests(self): { any }
+	function ReportResult(self, testId: string, result: { [string]: any }): nil
+	function ReportStarted(self, testId: string): nil
+end
+
 declare extern type TestRunResult extends Object with
+	Cancelled: number
 	Duration: number
 	Failed: number
 	Passed: number
 	Skipped: number
 	Status: EnumTestRunStatus
 	Summary: string
+	TimedOut: number
 	Total: number
+	Unsupported: number
 	function GetTests(self): { any }
 end
 
@@ -20465,12 +21260,14 @@ declare extern type VideoSampler extends Object with
 end
 
 declare extern type VirtualInput extends Object with
+	ScreenInsets: EnumScreenInsets
 	function SendKey(self, isPressed: boolean, keyCode: EnumKeyCode, isRepeatedKey: boolean?): nil
 	function SendMouseButton(self, position: Vector2, button: EnumUserInputType, isDown: boolean, repeatCount: number?): nil
 	function SendMouseDelta(self, positionDelta: Vector2): nil
 	function SendMousePosition(self, position: Vector2): nil
 	function SendPointerAction(self, position: Vector2, pointerAction: { [string]: any }): nil
 	function SendTextInput(self, text: string): nil
+	function SendTouch(self, touchId: number, state: EnumUserInputState, position: Vector2): nil
 end
 
 declare extern type VoxelBuffer extends Object with
@@ -20680,11 +21477,11 @@ declare Font: {
 }
 
 declare FloatCurveKey: {
-	new: ((time: number, value: number, Interpolation: EnumKeyInterpolationMode) -> FloatCurveKey),
+	new: ((time: number, value: number, Interpolation: EnumKeyInterpolationMode?) -> FloatCurveKey),
 }
 
 declare RotationCurveKey: {
-	new: ((time: number, value: CFrame, Interpolation: EnumKeyInterpolationMode) -> RotationCurveKey),
+	new: ((time: number, value: CFrame, Interpolation: EnumKeyInterpolationMode?) -> RotationCurveKey),
 }
 
 declare Secret: {
@@ -20702,6 +21499,10 @@ declare SecurityCapabilities: {
 declare User: {
 	fromId: ((id: number) -> User) & ((id: number, domainType: EnumDomainType, domainId: number) -> User),
 	fromString: ((userStr: string) -> User),
+}
+
+declare InstanceHandle: {
+	new: ((instance: Instance?) -> InstanceHandle),
 }
 
 

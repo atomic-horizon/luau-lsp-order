@@ -50,6 +50,7 @@ trace.json
 
 # Python venvs
 .venv
+__pycache__/
 
 # Claude
 .claude/
